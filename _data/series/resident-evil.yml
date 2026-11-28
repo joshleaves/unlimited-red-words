@@ -32,6 +32,20 @@ entries:
   - title: "Resident Evil 6"
     platform: Sony PlayStation 3
     release_date: 2012-10-02
+  # Films et séries
+  - title: "🎬 Resident Evil: Degeneration"
+    release_date: 2008-10-17
+    finished_date: true
+  - title: "🎬 Resident Evil: Damnation"
+    release_date: 2012-10-27
+    finished_date: true
+  - title: "🎬 Resident Evil: Vendetta"
+    release_date: 2017-05-27
+    finished_date: true
+  - title: "📺 Resident Evil: Infinite Darkness"
+    release_date: 2023-07-07
+    finished_date: true
+  # Spinoffs
   - title: "Resident Evil: The Umbrella Chronicles"
     platform: Sony PlayStation 3
     release_date: 2007-11-13
@@ -57,6 +71,13 @@ groups:
       - "Resident Evil 4"
       - "Resident Evil 5"
       - "Resident Evil 6"
+  - title: "Films et séries"
+    entries:
+      - "Resident Evil: Degeneration"
+      - "Resident Evil: Damnation"
+      - "Resident Evil: Vendetta"
+      - "Resident Evil: Infinite Darkness"
+      - "Resident Evil: Death Island"
   - title: "Remakes"
     entries:
       - "Resident Evil REmake"
