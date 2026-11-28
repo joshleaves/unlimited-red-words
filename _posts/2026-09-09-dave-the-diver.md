@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Dave the Diver"
-date: 2026-09-09 22:37:10 +01:00
+date: 2026-09-09 22:37:10 +02:00
 category: 🎮 Jeux vidéo
 tags: []
 media_subpath: /assets/images

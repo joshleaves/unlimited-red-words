@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Inspecteur Bayard"
-date: 2026-03-25 13:39:31 +02:00
+date: 2026-03-25 13:39:31 +01:00
 category: 📚 Littérature
 tags: []
 media_subpath: /assets/images

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Shinsekai: Into the Depths"
-date: 2026-09-11 00:33:30 +01:00
+date: 2026-09-11 00:33:30 +02:00
 category: 🎮 Jeux vidéo
 tags: ["🎮 Metroidvania"]
 media_subpath: /assets/images

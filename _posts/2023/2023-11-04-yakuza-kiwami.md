@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Yakuza Kiwami"
-date: 2023-11-04 22:37:49 +02:00
+date: 2023-11-04 22:37:49 +01:00
 category: 🎮 Jeux vidéo
 tags: []
 media_subpath: /assets/images

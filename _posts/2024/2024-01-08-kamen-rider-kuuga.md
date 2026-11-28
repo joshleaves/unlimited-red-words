@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Kamen Rider Kuuga"
-date: 2024-01-08 23:17:17 +02:00
+date: 2024-01-08 23:17:17 +01:00
 category: 📺 Série TV
 tags: []
 media_subpath: /assets/images

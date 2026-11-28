@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "13 Sentinels: Aegis Rim"
-date: 2026-09-14 07:41:48 +01:00
+date: 2026-09-14 07:41:48 +02:00
 category: 🎮 Jeux vidéo
 tags: []
 media_subpath: /assets/images

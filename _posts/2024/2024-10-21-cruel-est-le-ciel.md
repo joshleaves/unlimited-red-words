@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Cruel est le ciel"
-date: 2024-10-21 16:30:00 +0100
+date: 2024-10-21 16:30:00 +0200
 category: 📚 Littérature
 tags: ["📚 Atelier Akatombo"]
 media_subpath: /assets/images

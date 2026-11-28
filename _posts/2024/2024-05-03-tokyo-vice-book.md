@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Tokyo Vice (Le livre)"
-date: 2024-05-03 16:00:00 +0100
+date: 2024-05-03 16:00:00 +0200
 category: 📚 Littérature
 tags: []
 media_subpath: /assets/images

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "The Undeclared War"
-date: 2026-09-15 08:01:20 +01:00
+date: 2026-09-15 08:01:20 +02:00
 category: 📺 Série TV
 tags: []
 media_subpath: /assets/images

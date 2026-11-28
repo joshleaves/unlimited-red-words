@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Détective Conan: L'Ange déchu de l'asphalte"
-date: 2026-09-29 19:30:00 +01:00
+date: 2026-09-29 19:30:00 +02:00
 category: 🎬 Cinéma
 tags: []
 media_subpath: /assets/images

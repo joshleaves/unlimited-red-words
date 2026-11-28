@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Assassin's Creed Unity"
-date: 2026-10-01 23:37:38 +01:00
+date: 2026-10-01 23:37:38 +02:00
 category: 🎮 Jeux vidéo
 tags: []
 media_subpath: /assets/images

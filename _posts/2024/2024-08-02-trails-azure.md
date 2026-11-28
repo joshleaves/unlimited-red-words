@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "The Legend of Heroes: Trails to Azure"
-date: 2024-08-02 21:00:00 +0100
+date: 2024-08-02 21:00:00 +0200
 category: 🎮 Jeux vidéo
 tags: []
 media_subpath: /assets/images

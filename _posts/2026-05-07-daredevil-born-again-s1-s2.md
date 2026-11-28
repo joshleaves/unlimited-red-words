@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Daredevil: Born Again (S1-S2)"
-date: 2026-05-07 02:02:00 +0100
+date: 2026-05-07 02:02:00 +0200
 category: 📺 Série TV
 tags: []
 media_subpath: /assets/images

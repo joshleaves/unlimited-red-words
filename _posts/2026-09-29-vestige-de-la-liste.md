@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Vestige de la liste"
-date: 2026-09-29 02:40:20 +01:00
+date: 2026-09-29 02:40:20 +02:00
 category: 🧠 Dans ma tête
 tags: []
 media_subpath: /assets/images

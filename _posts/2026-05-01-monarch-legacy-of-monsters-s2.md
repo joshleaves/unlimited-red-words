@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Monarch: Legacy of Monsters (S2)"
-date: 2026-05-01 23:47:00 +0100
+date: 2026-05-01 23:47:00 +0200
 category: 📺 Série TV
 tags: []
 media_subpath: /assets/images

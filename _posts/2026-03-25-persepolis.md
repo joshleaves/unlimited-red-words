@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Persepolis"
-date: 2026-03-25 12:44:50 +02:00
+date: 2026-03-25 12:44:50 +01:00
 category: 📚 Littérature
 tags: []
 media_subpath: /assets/images

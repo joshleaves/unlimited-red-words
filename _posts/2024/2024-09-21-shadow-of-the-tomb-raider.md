@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Shadow of the Tomb Raider"
-date: 2024-09-21 19:30:00 +0100
+date: 2024-09-21 19:30:00 +0200
 category: 🎮 Jeux vidéo
 tags: []
 media_subpath: /assets/images

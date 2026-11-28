@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Gal Guardians: Servants of the Dark"
-date: 2025-04-21 23:19:53 +0100
+date: 2025-04-21 23:19:53 +0200
 category: 🎮 Jeux vidéo
 tags: ["🎮 Metroidvania"]
 media_subpath: /assets/images

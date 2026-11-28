@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Rise of the Tomb Raider"
-date: 2024-09-14 21:00:00 +0100
+date: 2024-09-14 21:00:00 +0200
 category: 🎮 Jeux vidéo
 tags: []
 media_subpath: /assets/images

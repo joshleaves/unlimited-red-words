@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Final Fantasy X-2"
-date: 2026-07-25 19:50:39 +01:00
+date: 2026-07-25 19:50:39 +02:00
 category: 🎮 Jeux vidéo
 tags: []
 media_subpath: /assets/images

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Rouge est la nuit"
-date: 2024-07-25 18:30:00 +0100
+date: 2024-07-25 18:30:00 +0200
 category: 📚 Littérature
 tags: ["📚 Atelier Akatombo"]
 media_subpath: /assets/images

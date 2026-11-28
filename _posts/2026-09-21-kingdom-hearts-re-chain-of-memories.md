@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Kingdom Hearts Re:Chain of Memories"
-date: 2026-09-21 09:37:47 +01:00
+date: 2026-09-21 09:37:47 +02:00
 category: 🎮 Jeux vidéo
 tags: []
 media_subpath: /assets/images

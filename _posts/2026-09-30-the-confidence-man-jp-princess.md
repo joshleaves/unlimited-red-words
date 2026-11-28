@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "The Confidence Man JP: Princess"
-date: 2026-09-30 23:51:28 +01:00
+date: 2026-09-30 23:51:28 +02:00
 category: 🎬 Cinéma
 tags: []
 media_subpath: /assets/images

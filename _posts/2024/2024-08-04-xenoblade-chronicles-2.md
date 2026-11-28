@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Xenoblade Chronicles 2"
-date: 2024-08-04 05:19:32 +0100
+date: 2024-08-04 05:19:32 +0200
 category: 🎮 Jeux vidéo
 tags: []
 media_subpath: /assets/images

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Le Dernier des Yakuzas"
-date: 2025-05-12 17:32:00 +0100
+date: 2025-05-12 17:32:00 +0200
 category: 📚 Littérature
 tags: []
 media_subpath: /assets/images

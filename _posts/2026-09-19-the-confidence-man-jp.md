@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "The Confidence Man JP"
-date: 2026-09-19 17:16:32 +01:00
+date: 2026-09-19 17:16:32 +02:00
 category: 📺 Série TV
 tags: []
 media_subpath: /assets/images

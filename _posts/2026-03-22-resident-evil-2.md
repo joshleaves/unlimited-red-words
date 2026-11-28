@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Resident Evil 2"
-date: 2026-03-22 07:31:21 +02:00
+date: 2026-03-22 07:31:21 +01:00
 category: 🎮 Jeux vidéo
 tags: []
 media_subpath: /assets/images

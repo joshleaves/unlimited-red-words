@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Xenoblade Chronicles X"
-date: 2025-05-08 02:49:32 +0100
+date: 2025-05-08 02:49:32 +0200
 category: 🎮 Jeux vidéo
 tags: ["🎶 Hiroyuki Sawano"]
 media_subpath: /assets/images
