@@ -13,7 +13,7 @@ release_date: 2019-05-17
 meta:
   series: "The Confidence Man JP"
   imdb: "https://www.imdb.com/title/tt9552258/"
-  wikipedia: "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%83%95%E3%82%A3%E3%83%87%E3%83%B3%E3%82%B9%E3%83%9E%E3%83%B3JP#%E3%82%B3%E3%83%B3%E3%83%95%E3%82%A3%E3%83%87%E3%83%B3%E3%82%B9%E3%83%9E%E3%83%B3JP_%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9%E7%B7%A8"
+  wikipedia: "https://ja.wikipedia.org/wiki/コンフィデンスマンJP#コンフィデンスマンJP_ロマンス編"
   mydramalist: "https://mydramalist.com/31293-the-confidence-man-jp-the-movie"
 ---
 
