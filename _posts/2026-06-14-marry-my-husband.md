@@ -50,7 +50,7 @@ Bien sûr, la société coréenne est ce qu'elle est, donc sa réussite passera 
 
 La série fera donc dans l'escalade: d'abord un croche-patte à la cantine totalement GRATUIT et digne des pires bouchers du football anglais, puis une petite humiliation publique devant l'association des anciens élèves afin de redorer son propre blason, puis lui faire perdre son boulot et la détruire socialement,... à ce moment-là, on n'est qu'à la moitié de la série, et on s'imagine qu'il sera difficile de faire pire, mais rassurez-vous, les écrivains coréens n'ont rien à envier aux écrivains de télénovelas mexicaines, et il sera vite question de familles riches, d'héritages, de mariages arrangés, d'hommes de main peu scrupuleux, de tentatives de meurtres,...
 
-Même si le plaisir de voir tout cet étalage de puissance de la part de notre <wiki>supercouple</wiki> est très jouissif, on s'interroge quand même sur le besoin de déployer tant d'énergie juste pour se venger. Perso, j'aurais investi dans [des actions Nvidia](https://www.google.com/finance/classic/quote/NVDA:NASDAQ?window=MAX) et je me serais acheté une île sur laquelle passer ma retraite à jouer aux jeux vidéos toute la journée en caleçon, mais bon, _you do you_ j'imagine.
+Même si le plaisir de voir tout cet étalage de puissance de la part de notre <wiki>supercouple</wiki> est très jouissif, on s'interroge quand même sur le besoin de déployer tant d'énergie juste pour se venger. Perso, j'aurais investi dans [des actions Nvidia](https://www.google.com/finance/classic/quote/NVDA:NASDAQ?window=MAX) et je me serais acheté une île sur laquelle passer ma retraite à jouer aux jeux vidéo toute la journée en caleçon, mais bon, _you do you_ j'imagine.
 
 # Je n'ai aucun ennemi
 
