@@ -12,7 +12,7 @@ rating: 2
 release_date: 2014-11-13
 meta:
   series: "Assassin's Creed"
-  platform: "PlayStation 4"
+  platform: "Sony PlayStation 4"
   code: "CUSA00605"
   steam: "https://store.steampowered.com/app/289650/Assassins_Creed_Unity/"
 ---
