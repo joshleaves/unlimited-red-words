@@ -1,6 +1,19 @@
 name: "Mobile Suit Gundam"
 icon: 📺
 entries:
+- title: "📚 Mobile Suit Gundam Unicorn"
+  release_date: 2006-09-26
+
+- title: "🎬 Mobile Suit Gundam Unicorn (Films)"
+  release_date: 2010-03-12
+  finished_date: true
+- title: "📚 Mobile Suit Gundam Unicorn: Bande Dessinée"
+  release_date: 2010-01-26
+  finished_date: 2026-09-18
+- title: "📚 Mobile Suit Gundam Unicorn: Bande Dessinee Episode: 0"
+  release_date: 2018-05-25
+  finished_date: true
+
 - title: "🎬 Mobile Suit Gundam Hathaway"
   release_date: 2021-06-11
   finished_date: true
@@ -10,7 +23,13 @@ groups:
     entries:
       - "Mobile Suit Gundam: Awakening, Escalation, Confrontation"
       - "Mobile Suit Gundam GQuuuuuuX"
-      - "Mobile Suit Gundam Unicorn - Bande Dessinee"
+  - title: "Universal Century: Unicorn"
+    entries:
+      - "Mobile Suit Gundam Unicorn"
+      - "Mobile Suit Gundam Unicorn: Bande Dessinée"
+      - "Mobile Suit Gundam Unicorn (Films)"
+      - "Mobile Suit Gundam Narrative"
+      - "Mobile Suit Gundam Unicorn: Bande Dessinee Episode: 0"
   - title: "Universal Century: Hathaway's Flash"
     entries:
       - "Mobile Suit Gundam Hathaway"
