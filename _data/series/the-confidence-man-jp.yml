@@ -4,8 +4,6 @@ entries:
 - title: "📺 The Confidence Man JP: Fortune"
   release_date: 2019-05-18
   finished_date: "2026-09-29 23:37:00"
-- title: "📺 The Confidence Queen"
-  release_date: 2025-09-06
 groups:
 - title: "The Confidence Man JP"
   entries:
@@ -16,4 +14,4 @@ groups:
     - "The Confidence Man JP: Hero"
 - title: "Spin-off coréen"
   entries:
-    - "The Confidence Queen"
+    - "The Confidence Queen KR"

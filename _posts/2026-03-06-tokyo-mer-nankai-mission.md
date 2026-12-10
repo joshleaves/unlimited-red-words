@@ -3,7 +3,7 @@ layout: post
 title:  "Tokyo MER: Nankai Mission"
 date: 2026-03-06 15:16:48 +01:00
 category: 🎬 Cinéma
-tags: []
+tags: ["🇯🇵 J-Drama"]
 media_subpath: /assets/images
 image:
   path: 2026-03-06-tokyo-mer-nankai-mission.jpg

@@ -3,7 +3,7 @@ layout: post
 title:  "Tokyo MER: The Movie"
 date: 2025-04-30 23:48:48 +02:00
 category: 🎬 Cinéma
-tags: []
+tags: ["🇯🇵 J-Drama"]
 media_subpath: /assets/images
 image:
   path: 2025/2025-04-30-tokyo-mer-the-movie.jpg

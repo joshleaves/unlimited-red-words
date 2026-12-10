@@ -3,7 +3,7 @@ layout: post
 title:  "Atelier (Underwear)"
 date: 2025-11-26 01:59:35 +01:00
 category: 📺 Série TV
-tags: ["📺 JDrama"]
+tags: ["🇯🇵 J-Drama"]
 media_subpath: /assets/images
 image:
   path: 2025/2025-11-26-atelier-underwear.jpg

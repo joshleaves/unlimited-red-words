@@ -3,7 +3,7 @@ layout: post
 title:  "The Confidence Man JP: Hero"
 date: "2026-10-03 05:06:30"
 category: 🎬 Cinéma
-tags: []
+tags: ["🇯🇵 J-Drama"]
 media_subpath: /assets/images
 image:
   path: 2026-10-03-the-confidence-man-jp-hero.jpg

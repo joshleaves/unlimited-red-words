@@ -3,7 +3,7 @@ layout: post
 title:  "The Confidence Man JP: Romance"
 date: 2026-09-25 21:34:47 +02:00
 category: 🎬 Cinéma
-tags: []
+tags: ["🇯🇵 J-Drama"]
 media_subpath: /assets/images
 image:
   path: 2026-09-25-the-confidence-man-jp-romance.jpg
