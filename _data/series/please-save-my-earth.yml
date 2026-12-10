@@ -1,0 +1,13 @@
+name: "Please Save My Earth"
+icon: 📚 
+entries:
+- title: "📚 Please Save My Earth"
+  release_date: 1986-12-20
+  finished_date: true
+- title: "📼 Please Save My Earth"
+  release_date: 1993-12-17
+  finished_date: true
+groups:
+  - title: "Édition française du manga"
+    entries:
+      - "Please Save My Earth, tome 1"
