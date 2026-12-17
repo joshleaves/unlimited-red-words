@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Ryuu Ga Gotoku: Ishin!"
+title:  "Ryu Ga Gotoku: Ishin!"
 date: 2025-10-18 13:53:16 +02:00
 category: 🎮 Jeux vidéo
 tags: []

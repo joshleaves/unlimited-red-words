@@ -1,6 +1,6 @@
 name: "Yakuza / Like a Dragon"
 icon: 🎮
-description: "La série de jeux <strong>Yakuza</strong>, aussi connue sous le nom <strong>Like a Dragon</strong> ou <strong>Ryuu ga Gotoku</strong>, par <i>SEGA</i>."
+description: "La série de jeux <strong>Yakuza</strong>, aussi connue sous le nom <strong>Like a Dragon</strong> ou <strong>Ryu ga Gotoku</strong>, par <i>SEGA</i>."
 entries:
   - title: "Yakuza"
     platform: Sony PlayStation 2
@@ -48,13 +48,10 @@ entries:
   - title: "Kurohyou: Ryu ga Gotoku Shinshou"
     platform: Sony PlayStation Portable
     release_date: 2010-09-22
-  - title: "Kurohyou 2: Ryuu ga Gotoku Ashura Hen"
+  - title: "Kurohyou 2: Ryu ga Gotoku Ashura Hen"
     platform: Sony PlayStation Portable
     release_date: 2012-03-22
   #  Spinoffs
-  - title: "Ryuu Ga Gotoku: Kenzan!"
-    platform: Sony PlayStation 3
-    release_date: 2008-03-06
   - title: "Yakuza: Dead Souls"
     platform: Sony PlayStation 3
     release_date: 2011-06-09
@@ -76,9 +73,9 @@ groups:
   - title: "Kurohyou"
     entries:
       - "Kurohyou: Ryu ga Gotoku Shinshou"
-      - "Kurohyou 2: Ryuu ga Gotoku Ashura Hen"
+      - "Kurohyou 2: Ryu ga Gotoku Ashura Hen"
   - title: "Spin-offs"
     entries:
-      - "Ryuu Ga Gotoku: Kenzan!"
-      - "Ryuu Ga Gotoku: Ishin!"
+      - "Ryu Ga Gotoku: Kenzan!"
+      - "Ryu Ga Gotoku: Ishin!"
       - "Fist of the North Star: Lost Paradise"
