@@ -3,7 +3,7 @@ layout: post
 title:  "Battlefield: Bad Company"
 date: 2025-09-04 04:39:33 +02:00
 category: 🎮 Jeux vidéo
-tags: []
+tags: ["🎮 Cinematic Shooter"]
 media_subpath: /assets/images
 image:
   path: 2025/2025-09-04-battlefield-bad-company.jpg
