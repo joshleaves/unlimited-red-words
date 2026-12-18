@@ -4,6 +4,9 @@ entries:
 - title: "📺 The Confidence Man JP: Fortune"
   release_date: 2019-05-18
   finished_date: "2026-09-29 23:37:00"
+- title: "📺 Great Pretender: Razbliuto"
+  release_date: 2024-02-23
+  finished_date: "2026-12-01 23:37:00"
 groups:
 - title: "The Confidence Man JP"
   entries:
@@ -12,6 +15,10 @@ groups:
     - "📺 The Confidence Man JP: Fortune"
     - "The Confidence Man JP: Princess"
     - "The Confidence Man JP: Hero"
+- title: "The Great Pretender"
+  entries:
+    - "Great Pretender"
+    - "📺 Great Pretender: Razbliuto"
 - title: "Spin-off coréen"
   entries:
     - "The Confidence Queen KR"
