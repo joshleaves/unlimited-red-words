@@ -1,0 +1,42 @@
+name: "Nasuverse"
+icon: 🎮
+entries:
+# Tsukihime
+  - title: "Tsukihime"
+    platform: PC
+    release_date: 2000-12-29
+  - title: "📺 Shingetsutan Tsukihime (Anime)"
+    release_date: 2003-10-09
+    finished_date: true
+  - title: "📚 Shingetsutan Tsukihime (Manga)"
+    release_date: 2004-05-27
+    finished_date: true
+
+# Fate
+  - title: "Fate/stay night"
+    platform: PC
+    release_date: 2004-01-30
+  - title: "📺 Fate/stay night"
+    release_date: 2006-01-07
+  - title: "📺 Fate/stay night: Unlimited Blade Works"
+    release_date: 2014-10-04
+    finished_date: true
+  - title: "📺 Fate/Zero"
+    release_date: 2011-10-01
+  - title: "🎬 Fate/stay night: Heaven's Feel"
+    release_date: 2017-10-14
+
+groups:
+  - title: "Tsukihime"
+    entries:
+      - "Tsukihime"
+      - "📺 Shingetsutan Tsukihime (Anime)"
+      - "📚 Shingetsutan Tsukihime (Manga)"
+  - title: "Fate"
+    entries:
+      - "Fate/stay night"
+      - "📺 Fate/stay night"
+      - "📺 Fate/stay night: Unlimited Blade Works"
+      - "📺 Fate/Zero"
+      - "Fate/EXTRA Last Encore"
+      - "🎬 Fate/stay night: Heaven's Feel"

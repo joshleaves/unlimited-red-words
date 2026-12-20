@@ -11,6 +11,7 @@ country: JP
 rating: 3
 release_date: 2018-01-28
 meta:
+  series: "Nasuverse"
   imdb: "https://www.imdb.com/title/tt7940468/"
   anidb: "https://anidb.net/anime/12046"
   wikipedia: "https://fr.wikipedia.org/wiki/Fate/EXTRA"
