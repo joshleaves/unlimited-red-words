@@ -1,0 +1,78 @@
+name: "Bayside Shakedown"
+icon: 📺
+entries:
+  - title: "📺 Bayside Shakedown"
+    release_date: 1997-01-07
+    finished_date: true
+
+# TV Specials
+  - title: "📺 Bayside Shakedown: Year-End Alert Special"
+    release_date: 1997-12-30
+    finished_date: true
+  - title: "📺 Bayside Shakedown: Female Officers' Side Story"
+    release_date: 1998-06-19
+    finished_date: true
+  - title: "📺 Bayside Shakedown: Fall Crime Eradication Special"
+    release_date: 1998-10-06
+    finished_date: true
+
+# Movies
+  - title: "🎬 Bayside Shakedown: The Movie"
+    release_date: 1998-10-31
+    finished_date: true
+  - title: "🎬 Bayside Shakedown: The Movie 2 - Blockade the Rainbow Bridge!"
+    release_date: 2003-07-19
+    finished_date: true
+
+# Spin-offs
+  - title: "🎬 Bayside Shakedown: Negotiator Masayoshi Mashita"
+    release_date: 2005-05-07
+    finished_date: true
+  - title: "🎬 Bayside Shakedown: The Suspect Shinji Muroi"
+    release_date: 2005-08-27
+    finished_date: true
+  - title: "📺 Bayside Shakedown: Fugitive Joichiro Kijima"
+    release_date: 2005-12-10
+    finished_date: true
+  - title: "📺 Bayside Shakedown: Lawyer Hideki Haijima"
+    release_date: 2006-10-28
+    finished_date: true
+
+# Revival
+  - title: "🎬 Bayside Shakedown: The Movie 3 - Set the Guys Loose!"
+    release_date: 2010-07-03
+  - title: "📺 Bayside Shakedown: The Last TV"
+    release_date: 2012-09-01
+  - title: "🎬 Bayside Shakedown: The Final - New Hope"
+    release_date: 2012-09-07
+
+# Shinji Muroi
+  - title: "🎬 Bayside Shakedown: Shinji Muroi: The Undefeated"
+    release_date: 2024-10-11
+  - title: "🎬 Bayside Shakedown: Shinji Muroi: The One Who Lives On"
+    release_date: 2024-11-15
+
+groups:
+  - title: "Original Series"
+    entries:
+      - "📺 ayside Shakedown"
+      - "📺 Bayside Shakedown: Year-End Alert Special"
+      - "📺 Bayside Shakedown: Female Officers' Side Story"
+      - "📺 Bayside Shakedown: Fall Crime Eradication Special"
+      - "🎬 Bayside Shakedown: The Movie"
+      - "🎬 Bayside Shakedown: The Movie 2 - Blockade the Rainbow Bridge!"
+  - title: "Spin-offs"
+    entries:
+      - "🎬 Bayside Shakedown: Negotiator Masayoshi Mashita"
+      - "🎬 Bayside Shakedown: The Suspect Shinji Muroi"
+      - "📺 Bayside Shakedown: Fugitive Joichiro Kijima"
+      - "📺 Bayside Shakedown: Lawyer Hideki Haijima"
+  - title: "Revival"
+    entries:
+      - "🎬 Bayside Shakedown: The Movie 3 - Set the Guys Loose!"
+      - "📺 Bayside Shakedown: The Last TV"
+      - "🎬 Bayside Shakedown: The Final - New Hope"
+  - title: "Shinji Muroi"
+    entries:
+      - "🎬 Bayside Shakedown: Shinji Muroi: The Undefeated"
+      - "🎬 Bayside Shakedown: Shinji Muroi: The One Who Lives On"
