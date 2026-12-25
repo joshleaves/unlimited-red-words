@@ -7,9 +7,6 @@ entries:
 # Adaptations originales
   - title: "📺 The Adventures of Mini-Goddess"
     release_date: 1998-04-06
-  - title: "🎬 Ah! My Goddess: The Movie"
-    release_date: 2000-10-21
-    finished_date: true
 
 # Séries TV
   - title: "📺 Ah! My Goddess (2005)"
