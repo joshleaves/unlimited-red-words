@@ -2,9 +2,6 @@ name: "Bayside Shakedown"
 icon: 📺
 entries:
 # TV Specials
-  - title: "📺 Bayside Shakedown: Female Officers' Side Story"
-    release_date: 1998-06-19
-    finished_date: true
   - title: "📺 Bayside Shakedown: Fall Crime Eradication Special"
     release_date: 1998-10-06
     finished_date: true

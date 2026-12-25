@@ -14,7 +14,6 @@ meta:
   series: "Bayside Shakedown"
   imdb: "https://www.imdb.com/title/tt0271095/"
   mydramalist: "https://mydramalist.com/5931-odoru-daisosasen-nenmatsu-tokubetsu-keikai-special"
-  wikipedia: ""
   start_date: 1997-12-30
   end_date: 1997-12-30
   network: "Fuji TV"
