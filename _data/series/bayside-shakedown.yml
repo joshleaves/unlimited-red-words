@@ -1,11 +1,6 @@
 name: "Bayside Shakedown"
 icon: 📺
 entries:
-# TV Specials
-  - title: "📺 Bayside Shakedown: Fall Crime Eradication Special"
-    release_date: 1998-10-06
-    finished_date: true
-
 # Movies
   - title: "🎬 Bayside Shakedown: The Movie"
     release_date: 1998-10-31
