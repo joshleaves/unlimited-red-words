@@ -11,6 +11,7 @@ country: JP
 rating: 3
 release_date: 1998-10-21
 meta:
+  list: "Wario Land"
   platform: "GameBoy Color"
   retroachievements:
     game_id: 14221

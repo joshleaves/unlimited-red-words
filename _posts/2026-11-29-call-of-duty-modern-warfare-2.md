@@ -11,7 +11,6 @@ country: US
 rating: 4
 release_date: 2009-11-10
 meta:
-  list: "Call of Duty"
   platform: "Sony PlayStation 3"
   code: "BLES00687"
   steam: "https://store.steampowered.com/app/10180/Call_of_Duty_Modern_Warfare_2_2009/"

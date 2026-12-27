@@ -11,7 +11,6 @@ country: US
 rating: 3
 release_date: 2007-11-06
 meta:
-  list: "Call of Duty"
   platform: "Sony PlayStation 3"
   code: "BLES00155"
   steam: "https://store.steampowered.com/app/7940/Call_of_Duty_4_Modern_Warfare_2007/"
