@@ -1,6 +1,34 @@
-name: "Xenoblade Chronicles"
+name: "Xeno"
 icon: 🎮
 entries:
+  - title: "Xenogeas"
+    platform: Sony PlayStation
+    release_date: 1998-02-11
+  # Xenosaga
+  - title: "Xenosaga Episode I: Der Wille zur Macht"
+    platform: Sony PlayStation 2
+    release_date: 2002-02-28
+  - title: "Xenosaga Episode II: Jenseits von Gut und Böse"
+    platform: Sony PlayStation 2
+    release_date: 2004-06-24
+  - title: "Xenosaga Episode III: Also sprach Zarathustra"
+    platform: Sony PlayStation 2
+    release_date: 2006-06-06
+  # Xenoblade Chronicles
   - title: "Xenoblade Chronicles 3"
     platform: Nintendo Switch
     release_date: 2022-07-29
+
+
+groups:
+  - title: "XenoSaga"
+    entries:
+      - "Xenosaga Episode I: Der Wille zur Macht"
+      - "Xenosaga Episode II: Jenseits von Gut und Böse"
+      - "Xenosaga Episode III: Also sprach Zarathustra"
+  - title: "Xenoblade Chronicles"
+    entries:
+      - "Xenoblade Chronicles"
+      - "Xenoblade Chronicles X"
+      - "Xenoblade Chronicles 2"
+      - "Xenoblade Chronicles 3"

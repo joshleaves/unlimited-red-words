@@ -12,6 +12,7 @@ rating: 4
 release_date: 1995-10-20
 meta:
   platform: "Super Nintendo"
+  steam: "https://store.steampowered.com/app/4193690/Terranigma/"
   retroachievements:
     game_id: 242
     count: 98

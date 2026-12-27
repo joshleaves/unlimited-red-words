@@ -1,3 +1,24 @@
 name: "John Wick"
 icon: 🎬
 entries:
+  - title: "🎬 John Wick"
+    release_date: 2014-10-24
+    finished_date: true
+  - title: "🎬 John Wick: Chapter 2"
+    release_date: 2017-02-10
+    finished_date: true
+  - title: "🎬 John Wick: Chapter 3 – Parabellum"
+    release_date: 2019-05-17
+    finished_date: true
+  - title: "🎬 John Wick: Chapter 4"
+    release_date: 2023-03-24
+    finished_date: true
+  # From the World of John Wick
+  - title: "📺 The Continental"
+    release_date: 2023-09-22
+
+groups:
+  - title: "From the World of John Wick"
+    entries:
+      - "The Continental"
+      - "Ballerina"

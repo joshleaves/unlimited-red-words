@@ -1,3 +1,109 @@
 name: "Kamen Rider"
 icon: 📺
+description: |-
+  Créée en 1971 par le mangaka <wiki>Shōtarō Ishinomori</wiki>, la franchise Kamen Rider est l'un des piliers du <wiki page="Tokusatsu">tokusatsu</wiki>. Après plusieurs séries durant l'<wiki page="Ère Shōwa (1926-1989)">ère Shōwa</wiki>, la franchise fait son grand retour à la télévision en 2000 avec [Kamen Rider Kuuga](/posts/kamen-rider-kuuga/), inaugurant l'<wiki page="Ère Heisei">ère des Heisei Riders</wiki>.
+  
+  Dès lors, une nouvelle série est diffusée chaque année, renouvelant ses personnages, son univers et ses thématiques. Kamen Rider Zero-One inaugure à son tour l'<wiki page="Ère Reiwa">ère Reiwa</wiki> en 2019.
+
 entries:
+  # Heisei Phase 1
+  - title: "📺 Kamen Rider Agito"
+    release_date: 2001-01-28
+    finished_date: true
+  - title: "📺 Kamen Rider Ryuki"
+    release_date: 2002-02-03
+    finished_date: true
+  - title: "📺 Kamen Rider 555"
+    release_date: 2003-01-26
+    finished_at: true
+  - title: "🎬 Kamen Rider 555: Paradise Lost"
+    release_date: 2003-08-16
+    finished_date: true
+  - title: "📺 Kamen Rider Blade"
+    release_date: 2004-01-25
+  - title: "📺 Kamen Rider Hibiki"
+    release_date: 2005-01-30
+  - title: "📺 Kamen Rider Kabuto"
+    release_date: 2006-01-29
+  - title: "📺 Kamen Rider Den-O"
+    release_date: 2007-01-28
+  - title: "📺 Kamen Rider Kiva"
+    release_date: 2008-01-27
+  - title: "📺 Kamen Rider Decade"
+    release_date: 2009-01-25
+
+  # Heisei Phase 2
+  - title: "📺 Kamen Rider W"
+    release_date: 2009-09-06
+  - title: "📺 Kamen Rider OOO"
+    release_date: 2010-09-05
+  - title: "📺 Kamen Rider Fourze"
+    release_date: 2011-09-04
+  - title: "📺 Kamen Rider Wizard"
+    release_date: 2012-09-02
+  - title: "📺 Kamen Rider Gaim"
+    release_date: 2013-10-06
+  - title: "📺 Kamen Rider Drive"
+    release_date: 2014-10-05
+  - title: "📺 Kamen Rider Ghost"
+    release_date: 2015-10-04
+  - title: "📺 Kamen Rider Ex-Aid"
+    release_date: 2016-10-02
+  - title: "📺 Kamen Rider Build"
+    release_date: 2017-09-03
+  - title: "📺 Kamen Rider Zi-O"
+    release_date: 2018-09-02
+    finished_date: true
+
+  # Reiwa
+  - title: "📺 Kamen Rider Zero-One"
+    release_date: 2019-09-01
+    finished_date: true
+  - title: "📺 Kamen Rider Saber"
+    release_date: 2020-09-06
+  - title: "📺 Kamen Rider Revice"
+    release_date: 2021-09-05
+  - title: "📺 Kamen Rider Geats"
+    release_date: 2022-09-04
+  - title: "📺 Kamen Rider Gotchard"
+    release_date: 2023-09-03
+  - title: "📺 Kamen Rider Gavv"
+    release_date: 2024-09-01
+  - title: "📺 Kamen Rider Zeztz"
+    release_date: 2025-09-07
+
+groups:
+  - title: "Heisei Phase 1"
+    entries:
+      - "Kamen Rider Kuuga"
+      - "Kamen Rider Agito"
+      - "Kamen Rider Ryuki"
+      - "Kamen Rider 555"
+      - "Kamen Rider 555: Paradise Lost"
+      - "Kamen Rider Blade"
+      - "Kamen Rider Hibiki"
+      - "Kamen Rider Kabuto"
+      - "Kamen Rider Den-O"
+      - "Kamen Rider Kiva"
+      - "Kamen Rider Decade"
+  - title: "Heisei Phase 2"
+    entries:
+      - "Kamen Rider W"
+      - "Kamen Rider OOO"
+      - "Kamen Rider Fourze"
+      - "Kamen Rider Wizard"
+      - "Kamen Rider Gaim"
+      - "Kamen Rider Drive"
+      - "Kamen Rider Ghost"
+      - "Kamen Rider Ex-Aid"
+      - "Kamen Rider Build"
+      - "Kamen Rider Zi-O"
+  - title: "Reiwa"
+    entries:
+      - "Kamen Rider Zero-One"
+      - "Kamen Rider Saber"
+      - "Kamen Rider Revice"
+      - "Kamen Rider Geats"
+      - "Kamen Rider Gotchard"
+      - "Kamen Rider Gavv"
+      - "Kamen Rider Zeztz"

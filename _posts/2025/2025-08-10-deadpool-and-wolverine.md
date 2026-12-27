@@ -11,7 +11,7 @@ country: US
 rating: 4
 release_date: 2024-07-26
 meta:
-  imdb: "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
+  imdb: "https://www.imdb.com/title/tt6263850/"
   wikipedia: "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine"
 ---
 

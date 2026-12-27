@@ -11,7 +11,7 @@ country: JP
 rating: 4
 release_date: 2015-04-29
 meta:
-  list: "Xenoblade Chronicles"
+  list: "Xeno"
   platform: Nintendo Switch
 ---
 

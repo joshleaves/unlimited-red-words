@@ -11,6 +11,7 @@ country: US
 rating: 3
 release_date: 2025-11-14
 meta:
+  imdb: "https://www.imdb.com/title/tt4712810/"
   wikipedia: "https://en.wikipedia.org/wiki/Now_You_See_Me:_Now_You_Don%27t"
 ---
 
