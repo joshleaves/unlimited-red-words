@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 2022-04-07
 meta:
-  series: "Jake Adelstein"
+  list: "Jake Adelstein"
   imdb: "https://www.imdb.com/title/tt2887954/"
   wikipedia: "https://en.wikipedia.org/wiki/Tokyo_Vice_(TV_series)"
   start_date: 2022-04-07

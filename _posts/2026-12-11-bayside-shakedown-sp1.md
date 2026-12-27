@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 1997-12-30
 meta:
-  series: "Bayside Shakedown"
+  list: "Bayside Shakedown"
   imdb: "https://www.imdb.com/title/tt0271095/"
   mydramalist: "https://mydramalist.com/5931-odoru-daisosasen-nenmatsu-tokubetsu-keikai-special"
   start_date: 1997-12-30
@@ -21,7 +21,7 @@ meta:
   episodes: 1
 ---
 
-J'ai parlé plusieurs fois du _pipeline_ des [J-Dramas](/tags/j-drama/): soit ils se poursuivent <wiki lang="en" page="AIBOU: Tokyo Detective Duo">sur plusieurs saisons/séries</wiki>, soit ils sont <wiki page="Keizoku 2: SPEC">bannis du format sériel</wiki> et sont [condamnés aux suites en films](/series/the-confidence-man-jp/), qu'ils soient sur le petit ou le grand écran.
+J'ai parlé plusieurs fois du _pipeline_ des [J-Dramas](/tags/j-drama/): soit ils se poursuivent <wiki lang="en" page="AIBOU: Tokyo Detective Duo">sur plusieurs saisons/séries</wiki>, soit ils sont <wiki page="Keizoku 2: SPEC">bannis du format sériel</wiki> et sont [condamnés aux suites en films](/lists/the-confidence-man-jp/), qu'ils soient sur le petit ou le grand écran.
 
 Ce qui va donc arriver à [Bayside Shakedown](/posts/bayside-shakedown/), pour le meilleur, et parfois pour le _mid_...
 

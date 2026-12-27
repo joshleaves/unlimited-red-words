@@ -1,0 +1,3 @@
+/series/ /lists/ 301
+/series /lists/ 301
+/series/* /lists/:splat 301

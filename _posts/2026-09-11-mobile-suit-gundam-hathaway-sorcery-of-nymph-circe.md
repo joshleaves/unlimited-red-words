@@ -11,7 +11,7 @@ country: JP
 rating: 2
 release_date: 2026-01-30
 meta:
-  series: "Mobile Suit Gundam"
+  list: "Mobile Suit Gundam"
   imdb: "https://www.imdb.com/title/tt32915652/"
   anidb: "https://anidb.net/anime/14043"
 ---

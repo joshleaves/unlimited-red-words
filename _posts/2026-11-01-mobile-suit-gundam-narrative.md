@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 2018-11-30
 meta:
-  series: "Mobile Suit Gundam"
+  list: "Mobile Suit Gundam"
   imdb: "https://www.imdb.com/title/tt9497146/"
   anidb: "https://anidb.net/anime/14042"
   watch: "https://www.crunchyroll.com/fr/series/G1XHJVWD3/mobile-suit-gundam-narrative"

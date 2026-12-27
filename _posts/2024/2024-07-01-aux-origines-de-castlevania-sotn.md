@@ -11,7 +11,7 @@ country: FR
 rating: 1
 release_date: 2020-09-24
 meta:
-  series: "Castlevania"
+  list: "Castlevania"
 ---
 
 # Un livre? Commençons par parler de l'écriture...

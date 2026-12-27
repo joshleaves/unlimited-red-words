@@ -11,7 +11,7 @@ country: JP
 rating: 2
 release_date: 2009-11-25
 meta:
-  series: "Reiko Himekawa"
+  list: "Reiko Himekawa"
   pages: 390
   author: "Tetsuya Honda / 誉田哲也"
   editor: "Atelier Akatombo"

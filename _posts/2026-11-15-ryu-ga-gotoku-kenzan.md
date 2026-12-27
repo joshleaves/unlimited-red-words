@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 2008-03-06
 meta:
-  series: "Yakuza / Like a Dragon"
+  list: "Yakuza / Like a Dragon"
   platform: "Sony PlayStation 3"
   code: "BLJM60064"
 ---
@@ -30,7 +30,7 @@ Oui, le _star system_ de **Yakuza** est né ici. Je n'ai pas reconnu assez de vi
 
 L'histoire aussi est vraiment du "_Yakuza-core_". Oh non, une trahison! Oh non, une personne va aller se planquer et vivre sous un autre nom! Oh non, un imposteur qui utilise mon nom! Oh non, une conspiration! Oh non, un combat qui semble perdu d'avance.
 
-Je joue pas vraiment aux [jeux Yakuza](/series/yakuza/) pour leur histoire, et c'est toujours le cas ici: l'intrigue semble vraiment peu intéressante, et m'a juste l'air de se...dérouler, avec des trahisons, des mensonges, qui ont juste l'air de tomber sur ce pauvre _Kiryu_ qui n'a rien demandé.
+Je joue pas vraiment aux [jeux Yakuza](/lists/yakuza/) pour leur histoire, et c'est toujours le cas ici: l'intrigue semble vraiment peu intéressante, et m'a juste l'air de se...dérouler, avec des trahisons, des mensonges, qui ont juste l'air de tomber sur ce pauvre _Kiryu_ qui n'a rien demandé.
 
 # Afin de préserver le monde de la dévastation
 
@@ -72,7 +72,7 @@ Pareil pour tout ce qui est secondaire: les clés de certains <wiki lang="ja" pa
 
 Heureusement, le jeu est sorti [avant que Sony ne requière chaque jeu d'avoir une liste de trophées](/posts/vestige-de-la-liste/), mais je n'ose pas imaginer la détresse d'un joueur qui veut/doit TOUT obtenir. Et c'est sans compter sur l'espèce de post-game trèèèès étrange qui place le joueur dans le monde du jeu, mais remet à zéro plein d'aspects de la progression du jeu (dont les sous-quêtes et les _Heat Actions_), tout en permettant de récolter des objets,... Je ne vois pas vraiment l'intérêt de ce mode, surtout vu la fin du jeu, ça n'a pas sa place ici, et ça n'a même pas l'aspect PRATIQUE qu'aurait un <wiki page="Nouvelle partie plus">New Game +</wiki> correct.
 
-La fin, parlons-en. C'est un peu toujours le même principe: on va affronter le méchant dans sa forteresse, un bon gros tunnel de combats, et à ce moment-là de l'histoire, le scénario est tellement parti dans tous les sens que j'en ai oublié le pourquoi, et je ne sais même plus s'il y a VRAIMENT un "pourquoi" qui ait encore du sens. Comme pour <wiki>Cowboy Bebop</wiki>, je ne suis qu'incompréhension devant ce baroud d'honneur viril. Ce n'est pas dérangeant, mais c'est encore cette sensation que le scénario est le PIRE morceau d'un jeu [Yakuza](/series/yakuza/): les choses se passent, _Kiryu_ est basculé à gauche à droite (et le joueur avec), et tout ce qui arrive n'arrive que parce que "le scénario le veut".
+La fin, parlons-en. C'est un peu toujours le même principe: on va affronter le méchant dans sa forteresse, un bon gros tunnel de combats, et à ce moment-là de l'histoire, le scénario est tellement parti dans tous les sens que j'en ai oublié le pourquoi, et je ne sais même plus s'il y a VRAIMENT un "pourquoi" qui ait encore du sens. Comme pour <wiki>Cowboy Bebop</wiki>, je ne suis qu'incompréhension devant ce baroud d'honneur viril. Ce n'est pas dérangeant, mais c'est encore cette sensation que le scénario est le PIRE morceau d'un jeu [Yakuza](/lists/yakuza/): les choses se passent, _Kiryu_ est basculé à gauche à droite (et le joueur avec), et tout ce qui arrive n'arrive que parce que "le scénario le veut".
 
 Alors que le jeu était jusque-là limité à ceux qui parlent la langue de <wiki page="Natsume Sōseki">Sōseki</wiki>, la sortie d'un [_fanpatch_ anglais](https://www.moddb.com/mods/ry-ga-gotoku-kenzan-english-translation-patch) en début de mois a permis de le sortir de sa "prison" et de le rendre accessible à tous. Dans la série, ce n'est pas la meilleure des histoires, ni le meilleur des jeux, et son ambiance n'avait pas le même affect sur moi que pouvaient l'avoir [le quartier de Shinjuku](/posts/judgment/) ou [l'époque du Bakumatsu](/posts/ryu-ga-gotoku-ishin/), mais il reste un bon jeu, et une incroyable vitrine sur ce que sera <wiki page="Yakuza 3">le futur de la série</wiki>, en attendant que sorte enfin un _fanpatch_ sur le port des deux premiers épisodes sur PS3, eux aussi jamais exportés hors de l'archipel...
 

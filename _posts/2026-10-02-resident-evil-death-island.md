@@ -11,12 +11,12 @@ country: JP
 rating: 3
 release_date: 2023-07-07
 meta:
-  series: "Resident Evil"
+  list: "Resident Evil"
   imdb: "https://www.imdb.com/title/tt26674627/"
   wikipedia: "https://en.wikipedia.org/wiki/Resident_Evil:_Death_Island"
 ---
 
-J'aime bien la [saga Resident Evil](/series/resident-evil/). J'avais bien aimé la <wiki page="Resident Evil (série de films)">série de films</wiki> aussi.
+J'aime bien la [saga Resident Evil](/lists/resident-evil/). J'avais bien aimé la <wiki page="Resident Evil (série de films)">série de films</wiki> aussi.
 
 Entre les deux, <wiki>Capcom</wiki> a repris le contrôle et a supervisé la production de films et d'une série animée qui étendent le lore canonique de la série, en permettant à nos héros <wiki page="Resident Evil: Degeneration">d'enfin se retrouver</wiki> après leur [seule apparition commune](/posts/resident-evil-2/), ou même de <wiki page="Resident Evil: Vendetta">se rencontrer pour la première fois</wiki>...
 

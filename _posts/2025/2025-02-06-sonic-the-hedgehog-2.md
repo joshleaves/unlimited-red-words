@@ -11,7 +11,7 @@ country: US
 rating: 3
 release_date: 2022-03-30
 meta:
-  series: "Sonic the Hedgehog"
+  list: "Sonic the Hedgehog"
   imdb: "https://www.imdb.com/title/tt12412888/"
 ---
 

@@ -11,7 +11,7 @@ country: US
 rating: 4
 release_date: 2014-02-25
 meta:
-  series: "Castlevania"
+  list: "Castlevania"
   platform: Sony PlayStation 3
   steam: https://store.steampowered.com/app/239250/Castlevania_Lords_of_Shadow_2/
 ---

@@ -11,7 +11,7 @@ country: US
 rating: 4
 release_date: 2024-12-10
 meta:
-  series: "Sonic the Hedgehog"
+  list: "Sonic the Hedgehog"
   imdb: "https://www.imdb.com/title/tt18259086/"
 ---
 

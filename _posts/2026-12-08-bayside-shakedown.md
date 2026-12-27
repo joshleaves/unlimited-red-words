@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 1997-01-07
 meta:
-  series: "Bayside Shakedown"
+  list: "Bayside Shakedown"
   watch: "https://www.netflix.com/title/81946821"
   imdb: "https://www.imdb.com/title/tt0210199/"
   wikipedia: "https://en.wikipedia.org/wiki/Bayside_Shakedown"
@@ -81,7 +81,7 @@ Enfin, le vrai point fort de la série, son personnage caché, c'est <wiki>Odaib
 
 Depuis mon premier séjour au Japon en 2013, à cause de <wiki>Digimon Adventure</wiki> (qui y localisait une partie de son intrigue) et de <wiki>Gundam</wiki> (qui y avait une statue [et un planétarium](/posts/mobile-suit-gundam-narrative/)), je vis une forte relation d'amour avec cette île artificielle dans la baie de _Tokyo_.
 
-C'est le 18 juin 2019 que je m'y suis rendu pour la dernière fois. Depuis, elle reste une forte partie de moi: je la découvre au hasard d'un stock-shot dans <wiki page="Arrow (série télévisée)">Arrow</wiki>, je la reconnais en décor dans des mangas, elle abrite le [Campus Clamp](/posts/x-1999/), le casino qui sert de climax au 22ème film [Detective Conan](/series/detective-conan/) s'y trouve, j'ai été capable de la reconnaître dans <yt video="uut9m188_JU&t=1m48s">le trailer de Ace Combat Infinity</yt>, et je la vois régulièrement dans plein de _dramas_, dont un moment magnifique avec <wiki lang="en">Hiroshi Fujioka</wiki> dans [Lupin no Musume](https://mydramalist.com/35243-daughter-of-lupin), et il m'arrive régulièrement de poster mes trouvailles sur [<i class="fab fa-x-twitter"></i> mon compte Twitter](https://x.com/search?q=from%3Ajoshleaves+odaiba).
+C'est le 18 juin 2019 que je m'y suis rendu pour la dernière fois. Depuis, elle reste une forte partie de moi: je la découvre au hasard d'un stock-shot dans <wiki page="Arrow (série télévisée)">Arrow</wiki>, je la reconnais en décor dans des mangas, elle abrite le [Campus Clamp](/posts/x-1999/), le casino qui sert de climax au 22ème film [Detective Conan](/lists/detective-conan/) s'y trouve, j'ai été capable de la reconnaître dans <yt video="uut9m188_JU&t=1m48s">le trailer de Ace Combat Infinity</yt>, et je la vois régulièrement dans plein de _dramas_, dont un moment magnifique avec <wiki lang="en">Hiroshi Fujioka</wiki> dans [Lupin no Musume](https://mydramalist.com/35243-daughter-of-lupin), et il m'arrive régulièrement de poster mes trouvailles sur [<i class="fab fa-x-twitter"></i> mon compte Twitter](https://x.com/search?q=from%3Ajoshleaves+odaiba).
 
 Eh bien figurez-vous que ce dernier exemple (et _Digimon_ aussi) a une explication tout à fait logique!
 
@@ -115,7 +115,7 @@ Et ainsi, sa protégée sécurisée dans une cellule de son commissariat, plutô
 
 À noter aussi que pour le temps d'une enquête, nos héros seront équipés d'armes à feu. Une scène très solennelle, où les acteurs feront tous preuve d'une [discipline de la gâchette](https://www.usconcealedcarry.com/resources/terminology/general-terms/trigger-discipline/) qui ferait honte à bien des séries, avant de se prendre le mur de la réalité: "Vous avez essayé de riposter alors qu'un suspect vous tirait dessus et mettait des innocents en danger? SUSPENDU!".
 
-C'est parfois frustrant: impossible de savoir si cette friction (ou plutôt, sa récurrence) est ancrée dans le réel, ou totalement fictive, ou même si elle n'est qu'une excuse pour rallonger les intrigues. Et c'est malheureusement un sujet qui avance assez peu, toute la "promesse" de l'intrigue avec _Muroi_ étant vraiment digne d'un pétard mouillé. Mais impossible de ne pas accrocher: entre son personnage principal au sourire contagieux, son _cast_ attachant, et son décor cher à mon coeur,... Me voici parti pour découvrir [une nouvelle franchise](/series/bayside-shakedown/)!
+C'est parfois frustrant: impossible de savoir si cette friction (ou plutôt, sa récurrence) est ancrée dans le réel, ou totalement fictive, ou même si elle n'est qu'une excuse pour rallonger les intrigues. Et c'est malheureusement un sujet qui avance assez peu, toute la "promesse" de l'intrigue avec _Muroi_ étant vraiment digne d'un pétard mouillé. Mais impossible de ne pas accrocher: entre son personnage principal au sourire contagieux, son _cast_ attachant, et son décor cher à mon coeur,... Me voici parti pour découvrir [une nouvelle franchise](/lists/bayside-shakedown/)!
 
 ***
 [^1]: Vous connaissez probablement ce mot pour le manga de course de voitures <wiki>Wangan Midnight</wiki> et surtout les jeux qui en sont adaptés. Ce manga tire son titre du nom de l'autoroute de <wiki>Wangan</wiki>. Le terme signifie aussi "littoral de baie", qui est l'endroit où le commissariat est situé.

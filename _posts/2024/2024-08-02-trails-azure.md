@@ -11,7 +11,7 @@ country: JP
 rating: 5
 release_date: 2011-09-29
 meta:
-  series: "Trails"
+  list: "Trails"
   platform: Sony PlayStation Vita
   steam: https://store.steampowered.com/app/1668520/The_Legend_of_Heroes_Trails_to_Azure/
 ---

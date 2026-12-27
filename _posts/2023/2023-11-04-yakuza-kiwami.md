@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 2016-01-21
 meta:
-  series: "Yakuza / Like a Dragon"
+  list: "Yakuza / Like a Dragon"
   platform: "Sony PlayStation 3"
   code: "BLJM61313"
   steam: "https://store.steampowered.com/app/834530/Yakuza_Kiwami/"

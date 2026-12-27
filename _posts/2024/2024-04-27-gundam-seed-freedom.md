@@ -11,7 +11,7 @@ country: JP
 rating: 4
 release_date: 2024-01-26
 meta:
-  series: "Mobile Suit Gundam"
+  list: "Mobile Suit Gundam"
   imdb: "https://www.imdb.com/title/tt14759062/"
 ---
 

@@ -11,7 +11,7 @@ country: US
 rating: 2
 release_date: 2006-11-22
 meta:
-  series: "Tom Clancy"
+  list: "Tom Clancy"
   code: BLES00054
   platform: Sony PlayStation 3
   steam: "https://store.steampowered.com/app/13540/Tom_Clancys_Rainbow_Six_Vegas/"

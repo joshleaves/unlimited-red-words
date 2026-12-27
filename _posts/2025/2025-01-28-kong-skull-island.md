@@ -11,7 +11,7 @@ country: US
 rating: 3
 release_date: 2017-03-10
 meta:
-  series: "Monsterverse"
+  list: "Monsterverse"
   imdb: "https://www.imdb.com/title/tt3731562/"
 ---
 

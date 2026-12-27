@@ -11,7 +11,7 @@ country: FR
 rating: 4
 release_date: 2014-11-26
 meta:
-  series: "Asterix"
+  list: "Asterix"
   imdb: "https://www.imdb.com/title/tt3759416/"
 ---
 

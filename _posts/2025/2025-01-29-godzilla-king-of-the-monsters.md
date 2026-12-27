@@ -11,7 +11,7 @@ country: US
 rating: 2
 release_date: 2019-05-31
 meta:
-  series: "Monsterverse"
+  list: "Monsterverse"
   imdb: "https://www.imdb.com/title/tt3741700/"
 ---
 

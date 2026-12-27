@@ -167,7 +167,7 @@ table.sortable th[data-sort] {
   background-color: var(--bs-secondary);
 }
 
-#page-series {
+#page-lists {
   ul > li {
     line-height: 1.5rem;
     padding: 0.6rem 0;
@@ -190,7 +190,7 @@ table.sortable th[data-sort] {
       }
     }
 
-    /* series title */
+    /* lists title */
     > a {
       border-bottom: none;
       font-size: 1.1rem;
@@ -210,13 +210,41 @@ table.sortable th[data-sort] {
   }
 }
 
-.series-filter {
+.lists-filter {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem;
 }
 
-.series-filter-badge {
+.lists-filter-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.lists-search-input {
+  flex: 1 1 12rem;
+  min-width: 0;
+  max-width: 100%;
+  padding: 0.3em 0.65em;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--text-color);
+  background: transparent;
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  border-radius: 50rem;
+}
+
+.lists-search-input:focus {
+  outline: none;
+  border-color: var(--link-color);
+}
+
+.lists-search-input::placeholder {
+  color: var(--text-muted-color);
+}
+
+.lists-filter-badge {
   display: inline-flex;
   align-items: center;
   gap: 0.35em;
@@ -231,20 +259,20 @@ table.sortable th[data-sort] {
   cursor: pointer;
 }
 
-.series-filter-badge:hover {
+.lists-filter-badge:hover {
   color: var(--link-color);
   border-color: var(--link-color);
 }
 
-.series-filter-badge[aria-pressed='false'] {
+.lists-filter-badge[aria-pressed='false'] {
   opacity: 0.45;
 }
 
-#page-series li.series-hidden {
+#page-lists li.lists-hidden {
   display: none !important;
 }
 
-.series-badge {
+.lists-badge {
   position: relative;
   display: flex;
   align-items: center;
@@ -259,18 +287,18 @@ table.sortable th[data-sort] {
   margin-left: 0.5rem;
 }
 
-.series-badge-fill {
+.lists-badge-fill {
   position: absolute;
   top: 0;
   bottom: 0;
   left: 0;
 }
 
-.series-badge-dropped {
+.lists-badge-dropped {
   background-color: var(--bs-secondary);
 }
 
-.series-badge-text {
+.lists-badge-text {
   position: relative;
   z-index: 1;
   font-size: 0.8rem;
@@ -284,18 +312,22 @@ table.sortable th[data-sort] {
 }
 
 /* No fill yet: text sits on the track, so use red instead of white */
-.series-badge.series-empty .series-badge-text {
+.lists-badge.lists-empty .lists-badge-text {
   color: var(--bs-danger);
   background-color: transparent;
 }
 
 @media (max-width: 575.98px) {
-  .series-badge {
+  .lists-badge {
     width: 90px;
+  }
+
+  .lists-search-input {
+    flex-basis: 100%;
   }
 }
 
-.series-group-header td {
+.lists-group-header td {
   font-weight: 600;
   font-size: 0.8rem;
   color: var(--text-muted-color, #6c757d);

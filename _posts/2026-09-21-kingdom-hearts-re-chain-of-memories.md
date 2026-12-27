@@ -11,14 +11,14 @@ country: JP
 rating: 2
 release_date: 2004-11-11
 meta:
-  series: "Kingdom Hearts"
+  list: "Kingdom Hearts"
   platform: "Sony PlayStation 3"
   code: "BLES01897"
   gog: "https://www.gog.com/dreamlist/game/kingdom-hearts-hd-1-5-2-5-remix-2017"
   steam: "https://store.steampowered.com/app/2552430/KINGDOM_HEARTS_HD_1525_ReMIX/"
 ---
 
-J'ai déjà parlé de [ma relation aux jeux GameBoy Advance](/posts/mega-man-battle-network/): c'était le summum de la nouveauté à l'époque, et même si l'émulation ne me permettait de voir que quelques frames par seconde, j'étais très content. Malheureusement, cette lenteur m'a empêché d'apprécier un jeu long. Ce qui est donc le cas de <wiki page="Kingdom Hearts: Chain of Memories">Chain of Memories</wiki>, le premier spinoff (suite?) de [la saga Kingdom Hearts](/series/kingdom-hearts/).
+J'ai déjà parlé de [ma relation aux jeux GameBoy Advance](/posts/mega-man-battle-network/): c'était le summum de la nouveauté à l'époque, et même si l'émulation ne me permettait de voir que quelques frames par seconde, j'étais très content. Malheureusement, cette lenteur m'a empêché d'apprécier un jeu long. Ce qui est donc le cas de <wiki page="Kingdom Hearts: Chain of Memories">Chain of Memories</wiki>, le premier spinoff (suite?) de [la saga Kingdom Hearts](/lists/kingdom-hearts/).
 
 Et quelque part, je regrette presque de ne pas avoir joué à ce jeu-là.
 

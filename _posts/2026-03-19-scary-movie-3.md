@@ -11,7 +11,7 @@ country: US
 rating: 1
 release_date: 2003-10-24
 meta:
-  series: "Scary Movie"
+  list: "Scary Movie"
   imdb: "https://www.imdb.com/title/tt0306047/"
 ---
 

@@ -11,7 +11,7 @@ country: US
 rating: 3
 release_date: 2011-04-27
 meta:
-  series: "South Park"
+  list: "South Park"
   imdb: "https://www.imdb.com/title/tt0121955/"
   wikipedia: "https://fr.wikipedia.org/wiki/South_Park"
   start_date: 2011-04-27

@@ -40,8 +40,8 @@
           {% elsif forloop.last %}
             {% if page.collection == 'tabs' %}
               <span>{{ site.data.locales[include.lang].tabs[item] | default: page.title }}</span>
-            {% elsif page.layout == 'series-single' %}
-              <span>{% if page.series_icon %}{{ page.series_icon }} {% endif %}{{ page.title }}</span>
+            {% elsif page.layout == 'lists-single' %}
+              <span>{% if page.list_icon %}{{ page.list_icon }} {% endif %}{{ page.title }}</span>
             {% else %}
               {% if page.tags.size > 0 %}
                 <span>
@@ -62,27 +62,27 @@
                   <a href="{{ page.meta.platform | slugify | prepend: '/categories/jeux-vidéo/' | append: '/' | relative_url }}">{{ page.meta.platform }}</a>
                 </span>
               {% endif %}
-              {% if page.meta.series %}
-                {% assign series_key = '' %}
-                {% assign series_icon = '' %}
-                {% for s in site.data.series %}
-                  {% if s[1].name == page.meta.series %}
-                    {% assign series_key = s[0] %}
-                    {% assign series_icon = s[1].icon %}
+              {% if page.meta.list %}
+                {% assign list_key = '' %}
+                {% assign list_icon = '' %}
+                {% for s in site.data.lists %}
+                  {% if s[1].name == page.meta.list %}
+                    {% assign list_key = s[0] %}
+                    {% assign list_icon = s[1].icon %}
                   {% endif %}
                 {% endfor %}
-                {% if series_key != '' %}
+                {% if list_key != '' %}
                   <span>
-                    {{ series_icon }} <a href="{{ series_key | prepend: '/series/' | append: '/' | relative_url }}">{{ page.meta.series }}</a>
+                    {{ list_icon }} <a href="{{ list_key | prepend: '/lists/' | append: '/' | relative_url }}">{{ page.meta.list }}</a>
                   </span>
                 {% endif %}
               {% endif %}
               <span>{% include post-title.html post=page %}</span>
             {% endif %}
 
-          {% elsif page.layout == 'series-single' %}
+          {% elsif page.layout == 'lists-single' %}
             <span>
-              <a href="{{ '/series/' | relative_url }}">Series</a>
+              <a href="{{ '/lists/' | relative_url }}">Listes</a>
             </span>
           {% elsif page.category %}
             <span><a href="/categories/{{ page.category | slugify | relative_url }}">{{ page.category }}</a></span>
@@ -110,6 +110,8 @@
       {% elsif page.collection == 'tabs' or page.layout == 'page' %}
         {%- capture tab_key -%}{{ page.url | split: '/' }}{%- endcapture -%}
         {{- site.data.locales[include.lang].tabs[tab_key] | default: page.title -}}
+      {% elsif page.layout == 'lists-single' %}
+        {% if page.list_icon %}{{ page.list_icon }} {% endif %}{{ page.title }}
       {% else %}
         {{- site.data.locales[include.lang].layout[page.layout] | default: page.layout | capitalize -}}
       {% endif %}

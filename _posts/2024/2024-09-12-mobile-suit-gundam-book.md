@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 1979-10-01
 meta:
-  series: "Mobile Suit Gundam"
+  list: "Mobile Suit Gundam"
 ---
 
 Déjà [évoquée ici](/posts/gundam-seed-freedom/), la saga Gundam a débuté en 1979 par une série animée, dirigée par le très acclamé réalisateur *Yoshiyuki Tomino*[^1]. En parallèle de la publication de la série, il adapte celle-ci en trois livres, afin de délivrer une histoire plus proche de son idée de départ.

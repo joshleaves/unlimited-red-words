@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 2019-09-26
 meta:
-  series: "Ys"
+  list: "Ys"
   platform: "Nintendo Switch"
   steam: "https://store.steampowered.com/app/1351630/Ys_IX_Monstrum_Nox/"
 ---

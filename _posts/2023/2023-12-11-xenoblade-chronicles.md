@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 2010-06-10
 meta:
-  series: "Xenoblade Chronicles"
+  list: "Xenoblade Chronicles"
   platform: Nintendo Switch
 ---
 

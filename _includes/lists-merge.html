@@ -1,0 +1,22 @@
+{% comment %}
+  Merges list data entries with posts declaring meta.list == f.name.
+  Sets: list_posts, entry_list, items (sorted by release_date).
+  Expects: f (list data hash from _data/lists).
+{% endcomment %}
+{% assign list_posts = site.posts | where_exp: 'p', 'p.meta.list == f.name' %}
+{% assign entry_list = '' | split: ',' %}
+{% for e in f.entries %}
+  {% assign e_slug = e.title | slugify %}
+  {% assign found = false %}
+  {% for p in list_posts %}
+    {% capture p_slug %}{% include lists-slug.html title=p.title %}{% endcapture %}{% assign p_slug = p_slug | strip %}
+    {% if p_slug == e_slug %}
+      {% assign found = true %}
+    {% endif %}
+  {% endfor %}
+  {% unless found %}
+    {% assign entry_list = entry_list | push: e %}
+  {% endunless %}
+{% endfor %}
+{% assign items = list_posts | concat: entry_list %}
+{% assign items = items | sort: 'release_date' %}

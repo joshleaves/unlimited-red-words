@@ -11,7 +11,7 @@ country: JP
 rating: 5
 release_date: 2000-10-21
 meta:
-  series: "Ah! My Goddess"
+  list: "Ah! My Goddess"
   imdb: "https://www.imdb.com/title/tt0265018/"
   anidb: "https://anidb.net/anime/206"
 ---
@@ -22,7 +22,7 @@ Et à ce moment-là, j'étais loin de le savoir, mais ce film est...parfait.
 
 # Aimés pour la vie
 
-Le film est pensé autant comme un film de fanservice que comme un film pour néophytes: après une ouverture mystérieuse sur la lune pour l'apparition de l'antagoniste du film, on retrouve _Keiichi_, alias _K1_, qui cherche _Belldandy_. Il la trouve à proximité d'un arbre: elle a déployé son ange, et les deux chantent en choeur pour redonner vie aux bourgeons d'un arbre mort, sous les yeux admiratifs de ses soeurs, _Skuld_ et _Urd_. Voilà, on saura à peine que "ça fait trois printemps que _Belldandy_ vit avec moi", mais pas de récap intempestif, on reste sur le <wiki lang="en">Show, don't tell</wiki>, et le spectateur a toutes les infos dont il a besoin pour comprendre toute la bonté et l'amour qui émanent de _Belldandy_. Prends ça dans les dents, [Conan](/series/detective-conan/) et tes [récaps de cinq minutes au début de chaque film](/posts/detective-conan-movie-28/)!
+Le film est pensé autant comme un film de fanservice que comme un film pour néophytes: après une ouverture mystérieuse sur la lune pour l'apparition de l'antagoniste du film, on retrouve _Keiichi_, alias _K1_, qui cherche _Belldandy_. Il la trouve à proximité d'un arbre: elle a déployé son ange, et les deux chantent en choeur pour redonner vie aux bourgeons d'un arbre mort, sous les yeux admiratifs de ses soeurs, _Skuld_ et _Urd_. Voilà, on saura à peine que "ça fait trois printemps que _Belldandy_ vit avec moi", mais pas de récap intempestif, on reste sur le <wiki lang="en">Show, don't tell</wiki>, et le spectateur a toutes les infos dont il a besoin pour comprendre toute la bonté et l'amour qui émanent de _Belldandy_. Prends ça dans les dents, [Conan](/lists/detective-conan/) et tes [récaps de cinq minutes au début de chaque film](/posts/detective-conan-movie-28/)!
 
 Il y a quelque chose de très manga-esque aussi là-dedans: à ce moment-là du manga, <wiki page="Kōsuke Fujishima">Fujishima</wiki> a enfin adopté son style "épuré", et la personnalité de _Belldandy_ brille par peu de mots, sa présence et son élégance faisant le reste. Pareil ici donc: elle n'a pas besoin de dire qu'elle aime tout le monde ou qu'elle est gentille, il suffira d'un plan où elle prend soin d'un chat errant au milieu d'une balade dans le sidecar de _Keiichi_.
 

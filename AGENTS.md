@@ -20,7 +20,7 @@ This site uses the Jekyll Chirpy theme, which splits CSS by environment:
 The purged Bootstrap is **not** generated during the Jekyll build. It must be
 regenerated locally and **committed**, otherwise production falls back to the
 gem's stale purged copy and custom Bootstrap classes used in `_layouts` /
-`_includes` (e.g. `mb-2`, `table-responsive`, series utilities) go missing.
+`_includes` (e.g. `mb-2`, `table-responsive`, lists utilities) go missing.
 
 ### Regenerate after changing HTML/templates/JS
 

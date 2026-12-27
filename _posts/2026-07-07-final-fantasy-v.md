@@ -11,7 +11,7 @@ country: JP
 rating: 4
 release_date: 1992-12-06
 meta:
-  series: Final Fantasy
+  list: Final Fantasy
   platform: "Game Boy Advance"
   wikipedia: "https://fr.wikipedia.org/wiki/Final_Fantasy_V"
   steam: "https://store.steampowered.com/app/1173810/FINAL_FANTASY_V/"

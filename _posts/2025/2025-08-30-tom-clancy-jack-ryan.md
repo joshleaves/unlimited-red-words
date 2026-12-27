@@ -11,7 +11,7 @@ country: US
 rating: 2
 release_date: 2019-10-31
 meta:
-  series: "Tom Clancy"
+  list: "Tom Clancy"
   imdb: "https://www.imdb.com/title/tt5057054/"
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Ryan_(TV_series)"
   start_date: 2018-08-31

@@ -11,7 +11,7 @@ country: JP
 rating: 4
 release_date: 2024-04-12
 meta:
-  series: "Détective Conan"
+  list: "Détective Conan"
   imdb: "https://www.imdb.com/title/tt31474158/"
 ---
 

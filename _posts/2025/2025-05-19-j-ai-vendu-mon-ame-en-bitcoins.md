@@ -11,7 +11,7 @@ country: JP
 rating: 2
 release_date: 2019-03-07
 meta:
-  series: "Jake Adelstein"
+  list: "Jake Adelstein"
   pages: 230
   author: Jake Adelstein
   editor: "Marchialy"

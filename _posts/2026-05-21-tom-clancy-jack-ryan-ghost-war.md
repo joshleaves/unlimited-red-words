@@ -11,7 +11,7 @@ country: US
 rating: 1
 release_date: 2026-05-15
 meta:
-  series: "Tom Clancy"
+  list: "Tom Clancy"
   imdb: "https://www.imdb.com/title/tt34378301/"
   watch: "https://www.primevideo.com/-/fr/detail/0SECUE0M0XPUAT47K4JWQT6573"
 ---

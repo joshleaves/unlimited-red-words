@@ -11,7 +11,7 @@ country: US
 rating: 3
 release_date: 2001-07-04
 meta:
-  series: "Scary Movie"
+  list: "Scary Movie"
   imdb: "https://www.imdb.com/title/tt0257106/"
 ---
 

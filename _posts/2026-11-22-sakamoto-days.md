@@ -52,7 +52,7 @@ Lorsqu'un manga est en difficulté dans les sondages, l'une des meilleures techn
 Malgré ses défauts, impossible de dire que _Sakamoto Days_ est mauvais, je ne pourrais pas lui donner [deux étoiles](/ratings/). Et pourtant, impossible de considérer qu'il arrive à décoller à un quelconque moment. Ses personnages hauts en couleur brillent, mais l'histoire est incapable de les mettre correctement en scène, et le manga reste résolument moyen. S'il n'avait pas [une seconde saison animée prévue pour 2027](https://anidb.net/anime/19775), il subirait un destin pire que d'être évincé du _Jump_: l'indifférence la plus totale.
 
 ***
-[^1]: En bonne convention [Trails](/series/trails-of/), on affronte des boss que l'intrigue a tous décrits comme "la seconde personne la plus puissante de l'univers, après dieu", qui ne révèlent l'étendue de leur pouvoir que dans une _cutscene_ après le combat.
+[^1]: En bonne convention [Trails](/lists/trails-of/), on affronte des boss que l'intrigue a tous décrits comme "la seconde personne la plus puissante de l'univers, après dieu", qui ne révèlent l'étendue de leur pouvoir que dans une _cutscene_ après le combat.
 [^2]: Techniquement, on a deux personnages secondaires "sympas" qui meurent mais on sent que l'auteur a vraiment pris dans le fond du panier.
 [^3]: Ou plutôt: mal exploité: son succès reposait sur son postulat de base, très drôle, et il a pris une direction différente qui n'a jamais convaincu.
 [^4]: Ce qui est plus ou moins le propos du manga <wiki>La Voie du tablier</wiki>, qui a préféré conserver son style et son humour sur la durée.

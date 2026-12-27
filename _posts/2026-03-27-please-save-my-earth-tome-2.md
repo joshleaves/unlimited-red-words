@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 2026-03-18
 meta:
-  series: "Please Save My Earth"
+  list: "Please Save My Earth"
   pages: 306
   author: "Saki Hiwatari"
   editor: "Panini Manga"
@@ -155,7 +155,7 @@ Mais ensuite, vient la discorde: de QUI parle _Tamura_ à ce moment-là? Parle-t
 
 Je crains de devoir mettre en défaut la traduction de _Panini_, celle de _Tonkam_ restant correcte, et la _Viz_ étant la meilleure: _Tamura_ rappelle que "comme toi, mon cher _Haru_", le frère s'est jeté dans cette rivière.
 
-À noter aussi qu'à ce moment-là, _Tamura_ emploie le pronom <wiki site="wiktionary" page="てめえ"><ruby>てめえ<rt>Temee</rt></ruby></wiki>, que les joueurs de [la série Yakuza](/series/yakuza/) connaissent bien, et qui rappelle son passé de chef de gang de motards.
+À noter aussi qu'à ce moment-là, _Tamura_ emploie le pronom <wiki site="wiktionary" page="てめえ"><ruby>てめえ<rt>Temee</rt></ruby></wiki>, que les joueurs de [la série Yakuza](/lists/yakuza/) connaissent bien, et qui rappelle son passé de chef de gang de motards.
 
 # Auto-promo et quatrième mur
 

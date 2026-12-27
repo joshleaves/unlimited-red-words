@@ -11,13 +11,13 @@ country: JP
 rating: 4
 release_date: 2003-03-13
 meta:
-  series: Final Fantasy
+  list: Final Fantasy
   platform: "Sony PlayStation 3"
   code: "BLES01880"
   steam: "https://store.steampowered.com/app/359870/FINAL_FANTASY_XX2_HD_Remaster/"
 ---
 
-Le [dixième épisode](/posts/final-fantasy-x/) de la saga [Final Fantasy](/series/final-fantasy/) a surpris par sa présentation, et a marqué par son histoire, mais aussi par...sa suite: jusque-là, aucun opus de la saga n'avait eu droit à une suite. Et comme le jeu auquel elle fait suite, celle-ci a fait parler, tant les partis pris changent de ce à quoi les joueurs avaient été habitués...
+Le [dixième épisode](/posts/final-fantasy-x/) de la saga [Final Fantasy](/lists/final-fantasy/) a surpris par sa présentation, et a marqué par son histoire, mais aussi par...sa suite: jusque-là, aucun opus de la saga n'avait eu droit à une suite. Et comme le jeu auquel elle fait suite, celle-ci a fait parler, tant les partis pris changent de ce à quoi les joueurs avaient été habitués...
 
 Fût un temps, on l'a même appelé "le FF de la <wiki>J-Pop</wiki>", ce qui était vu à l'époque comme un qualificatif dégradant par certains, alors que je trouve le qualificatif très positif...et aussi très faux.
 

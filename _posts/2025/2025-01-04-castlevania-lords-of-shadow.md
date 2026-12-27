@@ -11,7 +11,7 @@ country: US
 rating: 3
 release_date: 2010-10-05
 meta:
-  series: "Castlevania"
+  list: "Castlevania"
   platform: Sony PlayStation 3
   steam: https://store.steampowered.com/app/234080/Castlevania_Lords_of_Shadow__Ultimate_Edition/
 ---

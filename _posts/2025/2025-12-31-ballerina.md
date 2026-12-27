@@ -11,7 +11,7 @@ country: US
 rating: 3
 release_date: 2025-06-06
 meta:
-  series: "John Wick"
+  list: "John Wick"
   imdb: "https://www.imdb.com/title/tt7181546/"
 ---
 

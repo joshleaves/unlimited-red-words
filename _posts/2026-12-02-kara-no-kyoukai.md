@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 2007-12-01
 meta:
-  series: "Nasuverse"
+  list: "Nasuverse"
   imdb: "https://www.imdb.com/list/ls047365958/"
   anidb: "https://anidb.net/anime/4932"
   watch: "https://www.crunchyroll.com/fr/series/G6DK07N7R/the-garden-of-sinners"
@@ -22,7 +22,7 @@ J'en parle peu, mais j'aime bien [la franchise _fate_](/posts/fate-extra-last-en
 
 J'avais aussi beaucoup aimé <wiki page="Shingetsutan tsukihime">l'anime adapté du jeu Tsukihime</wiki>, ce qui m'a longtemps valu les moqueries des fans du <wiki page="Tsukihime">visual novel original</wiki>, qui rappellent régulièrement que "l'anime _Tsukihime_ n'a jamais existé".
 
-Bon et bien tout ça: la saga _fate_ et son milliard de déclinaisons (dont une magnifique <wiki page="Fate/Grand Order">machine à imprimer des billets</wiki>), la saga _Tsukihime_ et tous les jeux de combat qu'elle a engendrés[^2],... C'est (presque) tout basé sur les idées d'un seul homme, qui a écrit ces histoires, fondé le studio <wiki page="Type-Moon">TYPE-MOON</wiki> qui les publiera en jeux, et posé les bases de cet énorme univers partagé: <wiki>Kinoko Nasu</wiki>. Et donc, cet univers est le [Nasuverse](/series/nasuverse/).
+Bon et bien tout ça: la saga _fate_ et son milliard de déclinaisons (dont une magnifique <wiki page="Fate/Grand Order">machine à imprimer des billets</wiki>), la saga _Tsukihime_ et tous les jeux de combat qu'elle a engendrés[^2],... C'est (presque) tout basé sur les idées d'un seul homme, qui a écrit ces histoires, fondé le studio <wiki page="Type-Moon">TYPE-MOON</wiki> qui les publiera en jeux, et posé les bases de cet énorme univers partagé: <wiki>Kinoko Nasu</wiki>. Et donc, cet univers est le [Nasuverse](/lists/nasuverse/).
 
 En 2007, après les succès assez énormes de _Tsukihime_ puis _Fate/stay Night_, d'abord en jeux, puis en animes, le studio a le vent en poupe et les studios d'animation aimeraient sûrement adapter plus de trucs (et se faire plus de blé), mais voilà: le studio n'a produit QUE deux jeux majeurs[^3]. Heureusement, _Nasu_ est AUSSI un écrivain. Il lui reste même un vieux roman de 1998, et peut-être que le studio <wiki page="Ufotable">ufotable</wiki> pourrait en faire de l'or? 
 

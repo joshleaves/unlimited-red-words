@@ -11,7 +11,7 @@ country: JP
 rating: 4
 release_date: 2020-07-23
 meta:
-  series: "The Confidence Man JP"
+  list: "The Confidence Man JP"
   imdb: "https://www.imdb.com/title/tt12767996/"
   wikipedia: "https://ja.wikipedia.org/wiki/コンフィデンスマンJP#コンフィデンスマンJP_プリンセス編"
   mydramalist: "https://mydramalist.com/52901-the-confidence-man-jp-the-movie-2"

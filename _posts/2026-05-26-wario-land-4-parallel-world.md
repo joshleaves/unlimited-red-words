@@ -11,7 +11,7 @@ country: JP
 rating: 4
 release_date: 2021-08-27
 meta:
-  series: "Wario Land"
+  list: "Wario Land"
   platform: "Game Boy Advance"
   retroachievements:
     game_id: 17910

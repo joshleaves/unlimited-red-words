@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 2020-06-02
 meta:
-  series: "The Confidence Man JP"
+  list: "The Confidence Man JP"
   imdb: "https://www.imdb.com/title/tt11680468/"
   netflix: "https://www.netflix.com/title/81220435"
   anidb: "https://anidb.net/anime/14990"

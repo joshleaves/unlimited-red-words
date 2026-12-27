@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 2009-09-17
 meta:
-  series: "Tales of"
+  list: "Tales of"
   platform: "Sony PlayStation 3"
   code: "BLJS10053"
   steam: "https://store.steampowered.com/app/738540/Tales_of_Vesperia_Definitive_Edition/"

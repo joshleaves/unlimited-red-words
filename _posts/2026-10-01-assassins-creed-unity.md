@@ -11,13 +11,13 @@ country: US
 rating: 2
 release_date: 2014-11-13
 meta:
-  series: "Assassin's Creed"
+  list: "Assassin's Creed"
   platform: "Sony PlayStation 4"
   code: "CUSA00605"
   steam: "https://store.steampowered.com/app/289650/Assassins_Creed_Unity/"
 ---
 
-En 2021, d'août à novembre, j'ai [platiné](/posts/vestige-de-la-liste/) tous les [Assassin's Creed](/series/assassins-creed/) majeurs sortis sur [PlayStation 3](/categories/jeux-vidéo/sony-playstation-3/). C'était <wiki page="Assassin's Creed (jeu vidéo)">novateur</wiki>, <wiki page="Assassin's Creed II">abouti</wiki>, <wiki page="Assassin's Creed Brotherhood">confus</wiki>, <wiki page="Assassin's Creed Revelations">cinéma</wiki>, <wiki page="Assassin's Creed III">blockbuster</wiki>, <wiki page="Assassin's Creed III: Liberation">rafraîchissant</wiki>, <wiki page="Assassin's Creed IV Black Flag">la coolitude incarnée</wiki>, <wiki page="Assassin's Creed Rogue">un spinoff étrange</wiki>,...
+En 2021, d'août à novembre, j'ai [platiné](/posts/vestige-de-la-liste/) tous les [Assassin's Creed](/lists/assassins-creed/) majeurs sortis sur [PlayStation 3](/categories/jeux-vidéo/sony-playstation-3/). C'était <wiki page="Assassin's Creed (jeu vidéo)">novateur</wiki>, <wiki page="Assassin's Creed II">abouti</wiki>, <wiki page="Assassin's Creed Brotherhood">confus</wiki>, <wiki page="Assassin's Creed Revelations">cinéma</wiki>, <wiki page="Assassin's Creed III">blockbuster</wiki>, <wiki page="Assassin's Creed III: Liberation">rafraîchissant</wiki>, <wiki page="Assassin's Creed IV Black Flag">la coolitude incarnée</wiki>, <wiki page="Assassin's Creed Rogue">un spinoff étrange</wiki>,...
 
 La suite se déroulait sur [PlayStation 4](/categories/jeux-vidéo/sony-playstation-4/), et comme me l'avait dit un ami à l'époque: "Le mec du prochain AC, il s'appelle comme toi"[^1]. En plus de ça: toutes les vidéos YouTube répétaient à quel point le jeu avait "le plus beau <wiki>parkour</wiki>", puis il y avait le plaisir de <wiki page="Avantage du terrain">jouer à domicile</wiki>, il y avait cette petite séquence de <wiki page="Assassin's Creed Rogue">Rogue</wiki> dans laquelle on découvrait une intrigue parisienne,...
 

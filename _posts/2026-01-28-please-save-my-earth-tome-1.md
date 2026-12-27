@@ -11,7 +11,7 @@ country: JP
 rating: 4
 release_date: 2026-01-28
 meta:
-  series: "Please Save My Earth"
+  list: "Please Save My Earth"
   pages: 384
   author: "Saki Hiwatari"
   editor: "Panini Manga"

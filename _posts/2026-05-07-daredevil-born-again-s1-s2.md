@@ -11,7 +11,7 @@ country: US
 rating: 2
 release_date: 2025-03-04
 meta:
-  series: "Marvel Cinematic Universe"
+  list: "Marvel Cinematic Universe"
   imdb: "https://www.imdb.com/title/tt18923754/"
   wikipedia: "https://en.wikipedia.org/wiki/Daredevil:_Born_Again"
   start_date: 2025-03-04

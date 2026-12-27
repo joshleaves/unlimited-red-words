@@ -11,7 +11,7 @@ country: JP
 rating: 4
 release_date: 1993-02-21
 meta:
-  series: "Ah! My Goddess"
+  list: "Ah! My Goddess"
   imdb: "https://www.imdb.com/title/tt0107731"
   anidb: "https://anidb.net/anime/27"
   seasons: 1
@@ -52,7 +52,7 @@ Si vous ne connaissez <wiki>Ah! My Goddess</wiki> que par ses (nombreuses) illus
 
 Ce n'est qu'à peu près au volume 10 que le manga prend enfin la forme que l'on lui connaît aujourd'hui.
 
-On parle souvent de mangakas dont le dessin évolue avec le temps, par exemple <wiki>Saki Hiwatari</wiki> dans [Please Save My Earth](/series/please-save-my-earth/). Ici, ce n'est pas uniquement le temps qui a joué mais aussi... ces OAVs. Et surtout, leur _chara-designer_, <wiki lang="en">Hidenori Matsubara</wiki>, qui a posé des designs toujours dans la continuité des originaux, et que [Fujishima va progressivement intégrer dans son dessin](https://www.mangavore.fr/index.php/dossiers/rencontres-interviews/conference-de-presse-avec-kosuke-fujishima).
+On parle souvent de mangakas dont le dessin évolue avec le temps, par exemple <wiki>Saki Hiwatari</wiki> dans [Please Save My Earth](/lists/please-save-my-earth/). Ici, ce n'est pas uniquement le temps qui a joué mais aussi... ces OAVs. Et surtout, leur _chara-designer_, <wiki lang="en">Hidenori Matsubara</wiki>, qui a posé des designs toujours dans la continuité des originaux, et que [Fujishima va progressivement intégrer dans son dessin](https://www.mangavore.fr/index.php/dossiers/rencontres-interviews/conference-de-presse-avec-kosuke-fujishima).
 
 Pareil pour l'intrigue: le propos "_Belldandy_ est vraiment trop sexy, tout le monde veut la sauter" des premiers chapitres est mis à la poubelle, tout comme les péripéties "Oh non un démon arrive et nous emmerde pendant 8 volumes", la rivale amoureuse devient une personne mature capable de conversations adultes avec celle qui partage le coeur de l'homme qu'elle convoite, et _Belldandy_ gagne des émotions et une personnalité, loin de l'ingénue des débuts. Et même le seul élément que cette adaptation se permet d'inventer trouve sa place, est cohérent, et donne de la force à leur amour! Ce qui en fait une porte d'entrée super-agréable à suivre, dénuée de défauts, et qui ne donne qu'une envie: se ruer sur le manga.
 

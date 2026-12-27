@@ -11,7 +11,7 @@ country: US
 rating: 3
 release_date: 2001-07-11
 meta:
-  series: Final Fantasy
+  list: Final Fantasy
   imdb: "https://www.imdb.com/title/tt0173840/"
 ---
 

@@ -11,7 +11,7 @@ country: US
 rating: 3
 release_date: 2025-05-02
 meta:
-  series: "Marvel Cinematic Universe"
+  list: "Marvel Cinematic Universe"
   imdb: "https://www.imdb.com/title/tt20969586/"
 ---
 

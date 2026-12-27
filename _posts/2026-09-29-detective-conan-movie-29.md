@@ -10,9 +10,8 @@ image:
 country: JP
 rating: 3
 release_date: 2026-04-10
-series: "Détective Conan"
 meta:
-  series: "Détective Conan"
+  list: "Détective Conan"
   imdb: "https://www.imdb.com/title/tt39123115/"
 ---
 

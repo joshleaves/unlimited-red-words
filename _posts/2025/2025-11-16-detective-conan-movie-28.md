@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 2025-04-18
 meta:
-  series: "Détective Conan"
+  list: "Détective Conan"
   imdb: "https://www.imdb.com/fr/title/tt35444710/"
 ---
 

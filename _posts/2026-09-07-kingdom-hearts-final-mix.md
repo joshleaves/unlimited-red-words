@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 2002-03-28
 meta:
-  series: "Kingdom Hearts"
+  list: "Kingdom Hearts"
   platform: "Sony PlayStation 3"
   code: "BLES01897"
   gog: "https://www.gog.com/dreamlist/game/kingdom-hearts-hd-1-5-2-5-remix-2017"
@@ -24,9 +24,9 @@ Ce qui m'a donné envie de me remettre "proprement" à la série, à commencer p
 
 # Je pense à toi où que tu sois.
 
-Comme je (pense que je) le dis souvent, j'ai ["un rapport étrange"](/posts/final-fantasy-x-2/) et ["une histoire compliquée"](/posts/tales-of-graces-f/) avec la [saga Kingdom Hearts](/series/kingdom-hearts/): j'ai découvert <wiki page="Kingdom Hearts (jeu vidéo)">le premier jeu</wiki> chez un pote qui avait une PS2[^1], je ne me souviens plus où/comment/avec qui j'ai terminé le jeu, puis j'ai joué quelques heures au <wiki page="Kingdom Hearts: Chain of Memories">premier spinoff sur GBA</wiki> avant de vite l'abandonner au profit d'une lecture en ligne de résumés, et lorsqu'est sorti <yt video="zCa8w6mrDJg">le premier trailer du second jeu</yt>, tout semblait si fou que je DEVAIS jouer à ce jeu, et aujourd'hui encore, cette brève scène où _Sora_ et <wiki page="Hercule (film, 1997)">Hercule</wiki> partagent une poignée de main virile occupe mes pensées comme la quintessence du _cool_.
+Comme je (pense que je) le dis souvent, j'ai ["un rapport étrange"](/posts/final-fantasy-x-2/) et ["une histoire compliquée"](/posts/tales-of-graces-f/) avec la [saga Kingdom Hearts](/lists/kingdom-hearts/): j'ai découvert <wiki page="Kingdom Hearts (jeu vidéo)">le premier jeu</wiki> chez un pote qui avait une PS2[^1], je ne me souviens plus où/comment/avec qui j'ai terminé le jeu, puis j'ai joué quelques heures au <wiki page="Kingdom Hearts: Chain of Memories">premier spinoff sur GBA</wiki> avant de vite l'abandonner au profit d'une lecture en ligne de résumés, et lorsqu'est sorti <yt video="zCa8w6mrDJg">le premier trailer du second jeu</yt>, tout semblait si fou que je DEVAIS jouer à ce jeu, et aujourd'hui encore, cette brève scène où _Sora_ et <wiki page="Hercule (film, 1997)">Hercule</wiki> partagent une poignée de main virile occupe mes pensées comme la quintessence du _cool_.
 
-Et en plus, j'espérais qu'on y trouverait enfin des réponses à la [scène de fin secrète](https://kingdomhearts.fandom.com/fr/wiki/Another_side,_Another_story...) du premier. Vraiment, le [MCU](/series/marvel-cinematic-universe/) n'a rien inventé!
+Et en plus, j'espérais qu'on y trouverait enfin des réponses à la [scène de fin secrète](https://kingdomhearts.fandom.com/fr/wiki/Another_side,_Another_story...) du premier. Vraiment, le [MCU](/lists/marvel-cinematic-universe/) n'a rien inventé!
 
 Ce second épisode était bien la réussite espérée. Puis est venu <wiki page="Kingdom Hearts: Birth by Sleep">le second spin-off sur PSP</wiki>, [que ma soeur m'a offert, mais que je n'ai jamais fini](/posts/adieu-ma-portable/).
 

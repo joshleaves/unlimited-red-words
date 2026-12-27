@@ -60,4 +60,4 @@ C'était donc un moment laborieux. J'ai adoré découvrir cet univers, j'ai trou
  
 ***
 [^1]: Une pratique récurrente pour le studio: <wiki>Blue Dragon</wiki> était une exclusivité <wiki>Xbox 360</wiki> éditée par <wiki page="Xbox Game Studios">Microsoft</wiki> qui désirait inviter le public japonais à venir jouer sur sa console.
-[^2]: Et qui d'ailleurs est vraiment présente dans TOUS [les jeux de la saga](/series/final-fantasy/).
+[^2]: Et qui d'ailleurs est vraiment présente dans TOUS [les jeux de la saga](/lists/final-fantasy/).

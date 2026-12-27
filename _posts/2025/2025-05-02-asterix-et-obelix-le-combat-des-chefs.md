@@ -11,7 +11,7 @@ country: FR
 rating: 4
 release_date: 2025-04-30
 meta:
-  series: "Asterix"
+  list: "Asterix"
   imdb: "https://www.imdb.com/title/tt14164922/"
   wikipedia: "https://fr.wikipedia.org/wiki/Ast%C3%A9rix_et_Ob%C3%A9lix_:_Le_Combat_des_chefs"
   netflix: "https://www.netflix.com/fr/title/81316606"

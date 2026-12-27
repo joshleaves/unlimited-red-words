@@ -11,7 +11,7 @@ country: FR
 rating: 2
 release_date: 2006-07-10
 meta:
-  series: "Zodiaque"
+  list: "Zodiaque"
   imdb: "https://www.imdb.com/fr/title/tt37566913/"
   wikipedia: "https://fr.wikipedia.org/wiki/Le_Ma%C3%AEtre_du_Zodiaque"
   start_date: 2006-07-10

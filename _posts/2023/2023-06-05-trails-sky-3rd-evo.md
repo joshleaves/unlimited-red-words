@@ -11,7 +11,7 @@ country: JP
 rating: 4
 release_date: 2007-06-28
 meta:
-  series: "Trails"
+  list: "Trails"
   platform: Sony PlayStation Vita
   steam: https://store.steampowered.com/app/436670/The_Legend_of_Heroes_Trails_in_the_Sky_the_3rd/
 ---

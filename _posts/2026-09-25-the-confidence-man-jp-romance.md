@@ -11,7 +11,7 @@ country: JP
 rating: 3
 release_date: 2019-05-17
 meta:
-  series: "The Confidence Man JP"
+  list: "The Confidence Man JP"
   imdb: "https://www.imdb.com/title/tt9552258/"
   wikipedia: "https://ja.wikipedia.org/wiki/コンフィデンスマンJP#コンフィデンスマンJP_ロマンス編"
   mydramalist: "https://mydramalist.com/31293-the-confidence-man-jp-the-movie"

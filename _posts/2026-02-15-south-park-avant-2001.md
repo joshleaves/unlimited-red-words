@@ -11,7 +11,7 @@ country: US
 rating: 4
 release_date: 1997-08-13
 meta:
-  series: "South Park"
+  list: "South Park"
   imdb: "https://www.imdb.com/title/tt0121955/"
   wikipedia: "https://fr.wikipedia.org/wiki/South_Park"
   start_date: 1997-08-13

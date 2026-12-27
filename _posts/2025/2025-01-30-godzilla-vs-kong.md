@@ -11,11 +11,11 @@ country: US
 rating: 3
 release_date: 2021-03-24
 meta:
-  series: "Monsterverse"
+  list: "Monsterverse"
   imdb: "https://www.imdb.com/title/tt5034838/"
 ---
 
-Le plus grand problème de la franchise du [Monsterverse](/series/monsterverse/) semble être son incapacité à proposer des personnages qui s'établissent aussi bien que les monstres, ou les super-héros du MCU. Et ce film en est la preuve...
+Le plus grand problème de la franchise du [Monsterverse](/lists/monsterverse/) semble être son incapacité à proposer des personnages qui s'établissent aussi bien que les monstres, ou les super-héros du MCU. Et ce film en est la preuve...
 
 # Le Godzilla des enfants
 

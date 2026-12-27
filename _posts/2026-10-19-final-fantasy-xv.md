@@ -11,13 +11,13 @@ country: JP
 rating: 4
 release_date: 2016-11-29
 meta:
-  series: "Final Fantasy"
+  list: "Final Fantasy"
   platform: "Sony PlayStation 4"
   code: "CUSA01615"
   steam: "https://store.steampowered.com/app/637650/FINAL_FANTASY_XV_WINDOWS_EDITION/"
 ---
 
-Il y a deux jours[^1], <wiki>Final Fantasy XV</wiki> fêtait les dix ans de sa sortie, et un peu plus de vingt ans de gestation. Ma _timeline_ m'a proposé plusieurs tweets de joueurs qui aujourd'hui encore gardaient de très bons souvenirs du "pire [Final Fantasy](/series/final-fantasy/)". À ce moment-là, j'avais encore le souvenir de ma partie. Une longue quête[^2] qui m'avait procuré plaisir, frustrations, et interrogations. Des interrogations d'ailleurs, qui avaient toujours la même réponse:
+Il y a deux jours[^1], <wiki>Final Fantasy XV</wiki> fêtait les dix ans de sa sortie, et un peu plus de vingt ans de gestation. Ma _timeline_ m'a proposé plusieurs tweets de joueurs qui aujourd'hui encore gardaient de très bons souvenirs du "pire [Final Fantasy](/lists/final-fantasy/)". À ce moment-là, j'avais encore le souvenir de ma partie. Une longue quête[^2] qui m'avait procuré plaisir, frustrations, et interrogations. Des interrogations d'ailleurs, qui avaient toujours la même réponse:
 
 > C'est parce que _Final Fantasy XV_ est un jeu brisé.
 
@@ -103,7 +103,7 @@ Le premier festival est assez banal: il utilise la ville d'_Altissia_, qui sert 
 
 ![Rien n'est vrai, tout est permis](2026-10-19-ffxv-0086.jpg){: .right w="277" h="397" }
 
-Le second festival est bien plus intéressant et témoigne d'un amour du jeu vidéo en général: nos héros passent en ville au même moment qu'un [Festival des Assassins](https://finalfantasy.fandom.com/wiki/Final_Fantasy_XV:_Assassin%27s_Festival) dédié à la fois à la franchise [Assassin's Creed](/series/assassins-creed/) (qui existe dans l'univers du jeu, dont _Noctis_ et _Prompto_ sont fans) et aux _Assassins_ du jeu, qui apparemment existaient aussi dans cette ville. C'est un moment de jeu hallucinant: nos héros perdent temporairement leurs pouvoirs, et l'on se retrouve à escalader les toits de la ville, ou à se planquer derrière des murets, pour s'approcher discrétos des gardes mécaniques et les "assassiner" d'un coup, et même à effectuer un "Saut de la foi" iconique de la franchise.
+Le second festival est bien plus intéressant et témoigne d'un amour du jeu vidéo en général: nos héros passent en ville au même moment qu'un [Festival des Assassins](https://finalfantasy.fandom.com/wiki/Final_Fantasy_XV:_Assassin%27s_Festival) dédié à la fois à la franchise [Assassin's Creed](/lists/assassins-creed/) (qui existe dans l'univers du jeu, dont _Noctis_ et _Prompto_ sont fans) et aux _Assassins_ du jeu, qui apparemment existaient aussi dans cette ville. C'est un moment de jeu hallucinant: nos héros perdent temporairement leurs pouvoirs, et l'on se retrouve à escalader les toits de la ville, ou à se planquer derrière des murets, pour s'approcher discrétos des gardes mécaniques et les "assassiner" d'un coup, et même à effectuer un "Saut de la foi" iconique de la franchise.
 
 C'est aussi l'un des (trop rares) moments du jeu où l'on peut voir _Noctis_ sourire, ce qui contribue grandement à sa caractérisation, et va à l'encontre de la personnalité de sale gosse dépressif[^5] à laquelle on le résume trop souvent...
 

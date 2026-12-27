@@ -1,0 +1,114 @@
+---
+layout: page
+# List index: tag-style list rows with fixed progress badge + media/status/search filters
+---
+
+{% include lang.html %}
+
+{% assign games = 0 %}
+{% assign books = 0 %}
+{% assign films = 0 %}
+{% assign tv = 0 %}
+{% for list in site.data.lists %}
+  {% assign icon = list[1].icon %}
+  {% if icon == '🎮' %}
+    {% assign games = games | plus: 1 %}
+  {% elsif icon == '📚' %}
+    {% assign books = books | plus: 1 %}
+  {% elsif icon == '🎬' %}
+    {% assign films = films | plus: 1 %}
+  {% elsif icon == '📺' %}
+    {% assign tv = tv | plus: 1 %}
+  {% endif %}
+{% endfor %}
+
+<div id="page-lists">
+  <div class="lists-filter mb-3">
+    <input
+      type="search"
+      id="lists-search"
+      class="lists-search-input"
+      placeholder="Rechercher une liste…"
+      aria-label="Rechercher une liste"
+      autocomplete="off"
+    >
+    <div class="lists-filter-group" role="group" aria-label="Type de média">
+      <button class="lists-filter-badge lists-media-filter" data-filter="game" aria-pressed="true">🎮 Jeux ({{ games }})</button>
+      <button class="lists-filter-badge lists-media-filter" data-filter="book" aria-pressed="true">📚 Livres ({{ books }})</button>
+      <button class="lists-filter-badge lists-media-filter" data-filter="film" aria-pressed="true">🎬 Films ({{ films }})</button>
+      <button class="lists-filter-badge lists-media-filter" data-filter="tv" aria-pressed="true">📺 TV ({{ tv }})</button>
+    </div>
+    <div class="lists-filter-group" role="group" aria-label="Statut">
+      <button class="lists-filter-badge lists-status-filter" data-status="all" aria-pressed="true">Toutes</button>
+      <button class="lists-filter-badge lists-status-filter" data-status="progress" aria-pressed="false">En cours</button>
+      <button class="lists-filter-badge lists-status-filter" data-status="done" aria-pressed="false">Terminées</button>
+    </div>
+  </div>
+  <ul class="content ps-0">
+    {% for list in site.data.lists %}
+      {% assign f = list[1] %}
+      {% include lists-merge.html f=f %}
+      {% assign done = list_posts | size %}
+      {% for e in entry_list %}
+        {% if e.finished_date %}{% assign done = done | plus: 1 %}{% endif %}
+      {% endfor %}
+      {% assign posts_count = list_posts | size %}
+      {% assign dropped_count = 0 %}
+      {% for e in entry_list %}
+        {% if e.dropped %}{% assign dropped_count = dropped_count | plus: 1 %}{% endif %}
+      {% endfor %}
+      {% assign total = entry_list | size | plus: posts_count %}
+      {% assign resolved = done | plus: dropped_count %}
+      {% if total > 0 %}
+        {% assign pct = done | times: 100 | divided_by: total %}
+        {% assign drop_pct = dropped_count | times: 100 | divided_by: total %}
+        {% assign drop_left = done | times: 100 | divided_by: total %}
+      {% else %}
+        {% assign pct = 0 %}
+        {% assign drop_pct = 0 %}
+        {% assign drop_left = 0 %}
+      {% endif %}
+      {% assign status = 'progress' %}
+      {% if total > 0 and resolved == total and done > 0 %}
+        {% assign bar = 'bg-success' %}
+        {% assign badge = 'lists-done' %}
+        {% assign status = 'done' %}
+      {% elsif pct >= 50 %}
+        {% assign bar = 'bg-warning' %}
+        {% assign badge = 'lists-half' %}
+      {% elsif done == 0 %}
+        {% assign bar = 'bg-danger' %}
+        {% assign badge = 'lists-todo lists-empty' %}
+      {% else %}
+        {% assign bar = 'bg-danger' %}
+        {% assign badge = 'lists-todo' %}
+      {% endif %}
+      {% assign cat = '' %}
+      {% if f.icon == '🎮' %}
+        {% assign cat = 'game' %}
+      {% elsif f.icon == '📚' %}
+        {% assign cat = 'book' %}
+      {% elsif f.icon == '🎬' %}
+        {% assign cat = 'film' %}
+      {% elsif f.icon == '📺' %}
+        {% assign cat = 'tv' %}
+      {% endif %}
+      <li class="lists-item d-flex justify-content-between px-md-3 align-items-center" data-list-cat="{{ cat }}" data-list-status="{{ status }}" data-list-name="{{ f.name | escape }}">
+        <a href="{{ list[0] | prepend: '/lists/' | append: '/' | relative_url }}" class="text-truncate">{% if f.icon %}{{ f.icon }} {% endif %}{{ f.name }}</a>
+        <span class="dash flex-grow-1"></span>
+        <span class="lists-badge {{ badge }} text-nowrap" title="{{ done }} terminés{% if dropped_count > 0 %}, {{ dropped_count }} abandonné{% if dropped_count > 1 %}s{% endif %}{% endif %} ({{ total }} au total)">
+          <span class="lists-badge-fill {{ bar }}" style="width: {{ pct }}%"></span>
+          {% if drop_pct > 0 %}
+          {% if resolved == total %}
+          <span class="lists-badge-fill lists-badge-dropped" style="left: {{ drop_left }}%; width: {{ 100 | minus: pct }}%"></span>
+          {% else %}
+          <span class="lists-badge-fill lists-badge-dropped" style="left: {{ drop_left }}%; width: {{ drop_pct }}%"></span>
+          {% endif %}
+          {% endif %}
+          <span class="lists-badge-text">{{ resolved }}/{{ total }}</span>
+        </span>
+      </li>
+    {% endfor %}
+  </ul>
+  <p id="page-lists-empty" class="text-muted mt-3 mb-0 d-none">Aucune liste ne correspond.</p>
+</div>

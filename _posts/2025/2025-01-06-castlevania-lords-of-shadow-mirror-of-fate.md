@@ -11,7 +11,7 @@ country: US
 rating: 2
 release_date: 2013-03-05
 meta:
-  series: "Castlevania"
+  list: "Castlevania"
   platform: Sony PlayStation 3
   steam: https://store.steampowered.com/app/282530/Castlevania_Lords_of_Shadow__Mirror_of_Fate_HD/
 ---

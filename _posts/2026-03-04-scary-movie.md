@@ -11,7 +11,7 @@ country: US
 rating: 4
 release_date: 2000-07-01
 meta:
-  series: "Scary Movie"
+  list: "Scary Movie"
   imdb: "https://www.imdb.com/title/tt0175142/"
 ---
 
