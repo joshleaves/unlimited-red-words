@@ -1,0 +1,79 @@
+name: "Neon Genesis Evangelion"
+icon: 📺
+entries:
+  - title: "📺 Neon Genesis Evangelion"
+    release_date: 1995-10-04
+    finished_date: true
+  - title: "🎬 Neon Genesis Evangelion: Death & Rebirth"
+    release_date: 1997-03-15
+    finished_date: true
+  - title: "🎬 The End of Evangelion"
+    release_date: 1997-07-19
+    finished_date: true
+  - title: "📚 Neon Genesis Evangelion (Manga)"
+    release_date: 1994-12-26
+    finished_date: true
+
+  # Jeux vidéo
+  - title: "🎮 Neon Genesis Evangelion: Iron Maiden"
+    release_date: 1997-11-27
+  - title: "🎮 Neon Genesis Evangelion: Iron Maiden 2nd"
+    release_date: 2003-05-16
+
+  # Spin-offs
+  - title: "📚 Neon Genesis Evangelion: Iron Maiden 2nd (Manga)"
+    release_date: 2003-11-06
+    finished_date: true
+  - title: "📚 Neon Genesis Evangelion: Gakuen Datenroku"
+    release_date: 2007-10-24
+    finished_date: true
+  - title: "📚 RE-TAKE"
+    release_date: 2004-08-15
+    finished_date: true
+  - title: "📚 Neon Genesis Evangelion: Shinji Ikari Raising Project"
+    release_date: 2005-04-26
+    finished_date: true
+  - title: "📚 Petit Eva: Evangelion@School"
+    release_date: 2007-06-26
+    finished_date: true
+  - title: "📖 Neon Genesis Evangelion: ANIMA"
+    release_date: 2008-01-01
+
+  # Rebuild
+  - title: "🎬 Evangelion: 1.0 You Are (Not) Alone"
+    release_date: 2007-09-01
+    finished_date: true
+  - title: "🎬 Evangelion: 2.0 You Can (Not) Advance"
+    release_date: 2009-06-27
+    finished_date: true
+  - title: "🎬 Evangelion: 3.0 You Can (Not) Redo"
+    release_date: 2012-11-17
+    finished_date: true
+
+
+groups:
+  - title: "Série originale"
+    entries:
+      - "Neon Genesis Evangelion"
+      - "Neon Genesis Evangelion: Death & Rebirth"
+      - "The End of Evangelion"
+      - "Neon Genesis Evangelion (Manga)"
+  - title: "Rebuild of Evangelion"
+    entries:
+      - "Evangelion: 1.0 You Are (Not) Alone"
+      - "Evangelion: 2.0 You Can (Not) Advance"
+      - "Evangelion: 3.0 You Can (Not) Redo"
+      - "Evangelion: 3.0+1.0 Thrice Upon a Time"
+  - title: "Jeux vidéo"
+    entries:
+      - "Neon Genesis Evangelion: Iron Maiden"
+      - "Neon Genesis Evangelion: Iron Maiden 2nd"
+  - title: "Spin-offs"
+    entries:
+      - "Neon Genesis Evangelion: Iron Maiden 2nd (Manga)"
+      - "Neon Genesis Evangelion: Gakuen Datenroku"
+      - "RE-TAKE"
+      - "Neon Genesis Evangelion: Shinji Ikari Raising Project"
+      - "Petit Eva: Evangelion@School"
+      - "Neon Genesis Evangelion: ANIMA"
+
