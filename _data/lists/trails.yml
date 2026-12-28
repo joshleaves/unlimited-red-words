@@ -1,7 +1,12 @@
 name: "Trails"
 icon: 🎮
-description: "La série de jeux <strong>Trails</strong> par <i>Falcom</i>."
+description: |-
+  La série de jeux <wiki page="The Legend of Heroes: Trails">Trails</wiki> par <wiki page="Nihon Falcom">Falcom</wiki>.
 entries:
+  - title: "The Legend of Nayuta: Boundless Trails"
+    platform: Sony PlayStation Portable
+    release_date: 2012-07-26
+    finished_date: 2014-10-14
   - title: "The Legend of Heroes: Trails of Cold Steel III"
     platform: Sony PlayStation 4
     release_date: 2017-09-28
@@ -38,3 +43,6 @@ groups:
     entries:
       - "The Legend of Heroes: Trails through Daybreak"
       - "The Legend of Heroes: Trails through Daybreak II"
+  - title: "Spinoffs"
+    entries:
+      - "The Legend of Nayuta: Boundless Trails"

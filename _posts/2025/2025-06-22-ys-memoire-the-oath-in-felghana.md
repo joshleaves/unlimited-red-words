@@ -16,7 +16,7 @@ meta:
   steam: https://store.steampowered.com/app/207320/Ys_The_Oath_in_Felghana/
 ---
 
-Avec la série de jeux [Trails...](/lists/trails-of/), la série Ys est l'autre produit phare de la compagnie Falcom. Toutefois, ses épisodes ont connu une histoire généralement compliquée.
+Avec la série de jeux [Trails...](/lists/trails/), la série Ys est l'autre produit phare de la compagnie Falcom. Toutefois, ses épisodes ont connu une histoire généralement compliquée.
 
 Par exemple, l'épisode 4, sorti en 1993 en deux versions produites par deux compagnies différentes: **Ys IV: The Dawn of Ys** et **Ys IV: Mask of the Sun**, avant qu'en 2012, Falcom ne les réunisse en un remake unique: **Ys: Memories of Celceta**. Ou bien l'épisode 3, sorti en 1989 sous le nom **Ys III: Wanderers from Ys**, puis remasterisé en 2005 sur PS2, puis remake (en 2005 aussi) sur PC sous le nom **Ys: The Oath in Felghana**. Tout ce bordel, plus les changements constants de gameplay (Action-RPG en vue de dessus, en vue de côté, personnage solo, personnages en équipe,...), franchement, même pour moi qui apprécie la série dans sa globalité, je me suis retrouvé à sauter un tiers des épisodes, et à avoir du mal avec l'autre tiers.
 

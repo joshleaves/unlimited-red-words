@@ -110,7 +110,7 @@ En 2015, nouveau job, nouvelle copine, et nouvelle routine. Ainsi, chaque matin,
 
 ## Des classiques à la pelle!
 
-Je connais mes limites, et même si j'ai eu plus d'une fois l'occasion de télécharger les jeux de la série [Trails](/lists/trails-of/), le seul qui a attiré mon attention assez longtemps pour que j'ose y jouer fut le spinoff <wiki lang="en" page="The Legend of Nayuta: Boundless Trails">Nayuta no Kiseki</wiki>, à l'époque exclusif au Japon. Clairement, je n'étais pas vraiment prêt pour des jeux nécessitant autant d'attention que les [Trails](/lists/trails-of/), et cette aventure de type action-RPG, là encore pensée pour la portable, était tout à fait faisable, avec beaucoup de plaisir.
+Je connais mes limites, et même si j'ai eu plus d'une fois l'occasion de télécharger les jeux de la série [Trails](/lists/trails/), le seul qui a attiré mon attention assez longtemps pour que j'ose y jouer fut le spinoff <wiki lang="en" page="The Legend of Nayuta: Boundless Trails">Nayuta no Kiseki</wiki>, à l'époque exclusif au Japon. Clairement, je n'étais pas vraiment prêt pour des jeux nécessitant autant d'attention que les [Trails](/lists/trails/), et cette aventure de type action-RPG, là encore pensée pour la portable, était tout à fait faisable, avec beaucoup de plaisir.
 
 En revanche, relisant mes notes, je m'interroge sur la présence de <wiki>Valkyrie Profile: Lenneth</wiki>. Je sais que j'ai fini le jeu, mais je m'étonne d'avoir pu le finir à cette époque de ma vie, tant le jeu nécessite des ajustements de tous les instants pour qui veut accéder à la meilleure fin du jeu[^9]... Le jeu est très bien, mais je doute que j'aurais pu avancer dans le jeu sans avoir constamment un guide à côté.
 

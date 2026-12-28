@@ -5,12 +5,15 @@ entries:
   - title: "Ys I: Ancient Ys Vanished"
     platform: PC-8801
     release_date: 1987-11-21
+    finished_date: true
   - title: "Ys II: The Final Chapter"
     platform: PC-8801
     release_date: 1988-06-24
+    finished_date: true
   - title: "Ys III: Wanderers from Ys"
     platform: PC-8801
     release_date: 1989-07-21
+    dropped: true
   - title: "Ys IV: Mask of the Sun"
     platform: Super Nintendo
     release_date: 1993-11-19
@@ -20,15 +23,15 @@ entries:
   - title: "Ys VI: The Ark of Napishtim"
     platform: Sony PlayStation 2
     release_date: 2003-09-26
-    finished_date: true
+    finished_date: 2016-08-01
+  - title: "Ys Origin"
+    platform: "Sony PlayStation Vita"
+    release_date: 2006-12-21
+    finished_date: 2019-12-22
   - title: "Ys Seven"
     platform: Sony PlayStation Portable
     release_date: 2009-09-16
-    finished_date: true
-  - title: "Ys: Memories of Celceta"
-    platform: Sony PlayStation Vita
-    release_date: 2012-09-27
-    finished_date: 2023-06-24
+    finished_date: 2016-11-13
   - title: "Ys VIII: Lacrimosa of Dana"
     platform: Sony PlayStation Vita
     release_date: 2016-07-21
@@ -36,6 +39,12 @@ entries:
   - title: "Ys X: Nordics"
     platform: Nintendo Switch
     release_date: 2023-09-28
+
+  # Remakes
+  - title: "Ys: Memories of Celceta"
+    platform: Sony PlayStation Vita
+    release_date: 2012-09-27
+    finished_date: 2023-06-24
 
 groups:
 - title: "Remakes"

@@ -50,5 +50,5 @@ Par acquit de conscience, je suis allé voir <wiki page="Kōji Seto">la page Wik
 C'était un mauvais moment. Pas un "très" mauvais moment (le film reste regardable), mais un moment assez désagréable pour que je me dise "J'aurais préféré voir un autre film, j'aurais même préféré que ce film raconte autre chose".
 
 ***
-[^1]: Ce qui est évident dès le titre: il utilise le terme <wiki site="wiktionary" lang="en" page="英雄#Japanese"><ruby>英雄<rt>Eiyuu</rt></ruby></wiki>, comme utilisé dans les titres de la série [Legend of Heroes](/lists/trails-of/), tandis que la série <wiki page="Dragon Quest">DraQue</wiki> préfère employer le terme <wiki site="wiktionary" lang="en" page="勇者#Japanese"><ruby>勇者<rt>Yuusha</rt></ruby></wiki> pour désigner des héros "élus".
+[^1]: Ce qui est évident dès le titre: il utilise le terme <wiki site="wiktionary" lang="en" page="英雄#Japanese"><ruby>英雄<rt>Eiyuu</rt></ruby></wiki>, comme utilisé dans les titres de la série [Legend of Heroes](/lists/trails/), tandis que la série <wiki page="Dragon Quest">DraQue</wiki> préfère employer le terme <wiki site="wiktionary" lang="en" page="勇者#Japanese"><ruby>勇者<rt>Yuusha</rt></ruby></wiki> pour désigner des héros "élus".
 [^2]: Et qui est capable d'imiter son aînée tout en proposant ses propres idées totalement folles.
