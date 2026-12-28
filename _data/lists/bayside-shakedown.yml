@@ -1,10 +1,7 @@
 name: "Bayside Shakedown"
 icon: 📺
 entries:
-# Movies
-  - title: "🎬 Bayside Shakedown: The Movie"
-    release_date: 1998-10-31
-    finished_date: true
+# Moviess
   - title: "🎬 Bayside Shakedown: The Movie 2 - Blockade the Rainbow Bridge!"
     release_date: 2003-07-19
     finished_date: true
