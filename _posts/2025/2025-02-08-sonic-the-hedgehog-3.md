@@ -47,4 +47,4 @@ Et à voir Jim Carrey prendre tant de plaisir à cabotiner en incarnant cette fo
 
 * * *
 [^1]: Shadow apparaît pour la première fois en 2001 dans le jeu <wiki>Sonic Adventure 2</wiki>. Si tous les opus de la série ont leurs défauts (et détracteurs), celui-ci est l'un des rares à mettre à peu près tout le monde d'accord sur sa qualité.
-[^2]: Le *Akira Slide* est un plan emblématique du film <wiki page="Akira (film d'animation)">Akira</wiki> où le protagoniste surgit du bas de l'écran faisant un dérapage à moto perpendiculairement à la route. Ce plan a depuis été repris dans <yt video="A9hCzjBc7Q4">de très nombreux films et séries d'animation</yt>, mais aussi en live action, <yt="i-C9GaCgrMA">comme dans le film **Nope** de _Jordan Peele_</yt>.
+[^2]: Le *Akira Slide* est un plan emblématique du film <wiki page="Akira (film d'animation)">Akira</wiki> où le protagoniste surgit du bas de l'écran faisant un dérapage à moto perpendiculairement à la route. Ce plan a depuis été repris dans <yt video="A9hCzjBc7Q4">de très nombreux films et séries d'animation</yt>, mais aussi en live action, <yt video="i-C9GaCgrMA">comme dans le film **Nope** de _Jordan Peele_</yt>.

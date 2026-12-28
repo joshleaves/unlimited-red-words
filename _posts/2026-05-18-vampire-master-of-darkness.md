@@ -31,5 +31,5 @@ Le seul vrai point fort du jeu est son environnement: point de chateau ici, nous
 Pour quelques heures, si vous acceptez les déplacements raides de l'époque, ce jeu sera une vision intéressante du concept original.
 
 ***
-[^1]: Techniquement, à travers <wiki page="SIMS Co." lang="en">une de ses filiales</wiki>.
+[^1]: Techniquement, à travers <wiki lang="en" page="SIMS (company)">une de ses filiales</wiki>.
 [^2]: Qui sont...des coeurs. La série a accepté cette idée idiote depuis trente ans, et les joueurs aussi.

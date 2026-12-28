@@ -32,5 +32,5 @@ Le classicisme presque "convenu" du film est malheureusement sa plus grande faib
 
 * * *
 [^1]: Pour les curieux, il s'agissait de [<i class="fa-brands fa-dailymotion"></i> la collection 50ème anniversaire parue en 1990](https://www.dailymotion.com/video/xp97jo).
-[^2]: Le 21 de coeur de <wiki lang="en">pBonanza Bunny</wiki>, quelle idée, je pourrais en rire toute ma vie.
+[^2]: Le 21 de coeur de <wiki lang="en" page="Bonanza Bunny">pBonanza Bunny</wiki>, quelle idée, je pourrais en rire toute ma vie.
 [^3]: Bugs Bunny a bien un côté très malicieux, mais il est toujours face à plus méchant que lui.

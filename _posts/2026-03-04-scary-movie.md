@@ -23,7 +23,7 @@ La seconde, c'est que j'avais parlé à mon beau-père d'aller voir ce film en l
 
 # Le film qui fait peur
 
-Créé et porté par <wiki page="Marlon Wayans">Marlon</wiki>[^2] et <wiki>Shawn Wayans</wiki>, et réalisé par leur frère <wiki>Keenen Ivory Wayans</wiki>, ce film s'inspire sans rougir de <wiki page="Scream (film,1996)">Scream</wiki> (à qui il vole même le titre de développement), et <wiki>Souviens-toi… l'été dernier</wiki>, deux _slashers_ résolument orientés _teen_ écrits par <wiki>Kevin Williamson</wiki> et qui avaient fait fureur quelques années auparavant. C'est d'autant plus cocasse que le premier se voulait déjà un méta-commentaire des films d'horreur passés et en perte de souffle à l'aube du 21ème siècle...
+Créé et porté par <wiki page="Marlon Wayans">Marlon</wiki>[^2] et <wiki>Shawn Wayans</wiki>, et réalisé par leur frère <wiki>Keenen Ivory Wayans</wiki>, ce film s'inspire sans rougir de <wiki page="Scream (film, 1996)">Scream</wiki> (à qui il vole même le titre de développement), et <wiki>Souviens-toi… l'été dernier</wiki>, deux _slashers_ résolument orientés _teen_ écrits par <wiki>Kevin Williamson</wiki> et qui avaient fait fureur quelques années auparavant. C'est d'autant plus cocasse que le premier se voulait déjà un méta-commentaire des films d'horreur passés et en perte de souffle à l'aube du 21ème siècle...
 
 Tout comme dans ses inspirations, le film s'ouvre par un meurtre, et comme si l'on était dans un film des <wiki page="ZAZ (cinéma)">ZAZ</wiki>, les éléments comiques et dépourvus de sens s'accumulent à l'écran, et personne n'y trouvera à redire s'il faut pousser Mémé dans l'escalier. Le film est drôle. TRÈS drôle.
 

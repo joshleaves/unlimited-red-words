@@ -22,7 +22,7 @@ J'avais déjà parlé de [Keigo Higashino](/posts/le-devouement-du-suspect-x/) e
 
 # Retour vers le passé
 
-Le thème du dialogue entre présent est passé est courant dans la fiction. On a par exemple eu le film <wiki>Fréquence Interdite</wiki>, où une radio permet à un fils d'aider son père à résoudre une enquête trente ans plus tôt, puis la série Coréenne <wiki page="Signal (série télévisée)">Signal</wiki>[^1] où deux détectives s'entraident à travers un talkie-walkie pour attraper un serial killer.
+Le thème du dialogue entre présent est passé est courant dans la fiction. On a par exemple eu le film <wiki>Fréquence interdite</wiki>, où une radio permet à un fils d'aider son père à résoudre une enquête trente ans plus tôt, puis la série Coréenne <wiki page="Signal (série télévisée)">Signal</wiki>[^1] où deux détectives s'entraident à travers un talkie-walkie pour attraper un serial killer.
 
 Le propos est très différent cette fois-ci: on découvrent trois cambrioleurs qui se planquent dans un magasin abandonné, et y reçoivent une lettre écrite 32 ans plus tôt... Leur correspondance permettra-t-elle de changer les destins? Et quid du leur?
 

@@ -58,7 +58,7 @@ C'est le second chapitre/film qui se permet d'entrer dans la complexité: les or
 
 C'est là aussi que le lecteur qui n'est pas _docteur ès TYPE-MOON_ va commencer à se sentir perdu: qu'est-ce que la [Racine](https://typemoon.fandom.com/wiki/Swirl_of_the_Root)? Saviez-vous que la magie n'est qu'une "science surnaturelle" basée sur la [Thaumaturgie](https://typemoon.fandom.com/wiki/Magecraft), mais qu'il existe cinq ["Vraies Magies"](https://typemoon.fandom.com/wiki/Magic) que les êtres humains ne peuvent pas reproduire?
 
-Moi non, et n'étant pas un pro de cette cosmologie, je me sens pris au piège: je me suis attaché à ces personnages, et maintenant, je me retrouve à lire <wiki page="https://fr.wikipedia.org/wiki/Livre_de_la_Gen%C3%A8se">la Genèse</wiki>...
+Moi non, et n'étant pas un pro de cette cosmologie, je me sens pris au piège: je me suis attaché à ces personnages, et maintenant, je me retrouve à lire <wiki page="Livre de la Genèse">la Genèse</wiki>...
 
 Et en plus, ce second chapitre/film se termine sur un _cliffhanger_ qui ne sera donc continué que (selon mon schéma) dans le quatrième chapitre/film, mais ne sera réellement raconté (selon mes souvenirs) dans le septième chapitre/film. Quel bordel.
 

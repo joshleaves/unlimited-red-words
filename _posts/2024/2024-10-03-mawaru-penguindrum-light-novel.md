@@ -34,7 +34,7 @@ Cet élément n'apparaît que dans trois scènes[^4] des 24 épisodes de la sér
 
 # Des robots dans le métro
 
-Durant sa diffusion hebdomadaire, la série était régulièrement analysée, comme l'était **LOST** en son temps[^5]. Très vite, les éléments donnés se sont aggravés: la série faisait référence aux <wiki page="Attentat au sarin gand le métro de Tokyo">attentats au gaz sarin de 1995 dans le métro de Tokyo</wiki>, certains personnages "alliés" se révélaient soudainement avoir les pires des intentions envers ces enfants livrés à eux-mêmes,...
+Durant sa diffusion hebdomadaire, la série était régulièrement analysée, comme l'était **LOST** en son temps[^5]. Très vite, les éléments donnés se sont aggravés: la série faisait référence aux <wiki page="Attentat au sarin dans le métro de Tokyo">attentats au gaz sarin de 1995 dans le métro de Tokyo</wiki>, certains personnages "alliés" se révélaient soudainement avoir les pires des intentions envers ces enfants livrés à eux-mêmes,...
 
 Pourtant, la série dans son ensemble reste optimiste, et la relire ici m'a à nouveau rappelé à quel point j'ai toujours aimé la regarder, sans y trouver de "temps mort".
 

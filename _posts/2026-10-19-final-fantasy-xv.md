@@ -188,7 +188,7 @@ Mais on ne peut rien y faire: le jeu est sorti, et toutes les tentatives de l'ag
 # Amis pour la vie
 
 > C'est un endroit que vous... avez créé tous ensemble pour vous retrouver. **La partie la plus importante de votre vie a été le temps que vous avez passé avec ces gens** sur cette île. C'est pourquoi vous êtes tous ici. **Personne ne le fait seul**, Jack. **Tu avais besoin d'eux tous, et ils avaient besoin de toi.**  
-> — <wiki page="Lost : Les Disparus">Lost</wiki>, saison 6, épisode 18: <wiki page="Épisodes 17 & 18 : Fin">Fin</wiki>  
+> — <wiki page="Lost : Les Disparus">Lost</wiki>, saison 6, épisode 18: <wiki page="Fin (Lost : Les Disparus)">Fin</wiki>  
 
 Alors je me console avec ce qui était parfait: aucun jeu n'a aussi bien écrit et décrit une amitié.
 

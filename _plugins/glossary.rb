@@ -6,6 +6,7 @@ require 'nokogiri'
 require 'cgi'
 
 GLOSSARY_RE = /<glossary\b[^>]*>.*?<\/glossary>/mi
+GLOSSARY_ATTRS = %w[term markdown].freeze
 
 Jekyll::Hooks.register [:documents, :pages], :post_render do |doc|
   out = doc.output
@@ -22,6 +23,10 @@ Jekyll::Hooks.register [:documents, :pages], :post_render do |doc|
   doc.output = out.gsub(GLOSSARY_RE) do |match|
     node = Nokogiri::HTML5.fragment(match).at_css('glossary')
     next match unless node
+
+    (node.attributes.keys - GLOSSARY_ATTRS).each do |attr|
+      TagErrors.warn 'Glossary:', "unknown attribute #{attr.inspect} in #{doc.relative_path}: #{match}"
+    end
 
     label = node.inner_html.strip
     lookup = node['term'].to_s.strip
@@ -47,5 +52,9 @@ Jekyll::Hooks.register [:documents, :pages], :post_render do |doc|
       %(<span class="glossary-tip" id="#{tip_id}" role="tooltip">) +
       %(<span class="glossary-tip-term">#{CGI.escapeHTML(entry['term'].to_s)}</span>) +
       %(<span class="glossary-tip-def">#{definition}</span></span></span>)
+  end
+
+  if (left = doc.output[/<glossary\b[^>]*>?/i])
+    TagErrors.warn 'Glossary:', "unparsed tag #{left.inspect} in #{doc.relative_path}"
   end
 end

@@ -25,7 +25,7 @@ Ce jeu est...un OVNI.
 
 Produit et développé par <wiki>Capcom</wiki>, il est d'abord sorti sur <wiki>Apple Arcade</wiki> (quoi?) avant d'enfin arriver sur <wiki page="Nintendo Switch">Switch</wiki>, et c'est tout. Si vous cherchez le jeu sur <wiki>Steam</wiki>, vous aurez droit aux BO du jeu, mais pas au jeu. C'est assez étrange car rien ne s'oppose à un gameplay PC ou consoles de salon, mais soit.
 
-Le jeu a quelque chose de totalement étrange, et l'on se demande où l'entreprise a trouvé le créneau pour le sortir, coincé au milieu de ses franchises gros budget comme <wiki page="Resident Evil">Resident Evil</wiki> ou <wiki page="Street Fighter (série de jeux vidéo)">Street Fighter</wiki>. On se demande même pourquoi le jeu n'a pas été exposé à plus d'attention: le récent <wiki page="Pragmata (jeu vidéo)">Pragmata</wiki> a été salué par tous comme un très bon produit "simple et sympa" comparé à l'avalanche de succès mijotés aux petits oignons que le studio doit pondre.
+Le jeu a quelque chose de totalement étrange, et l'on se demande où l'entreprise a trouvé le créneau pour le sortir, coincé au milieu de ses franchises gros budget comme <wiki>Resident Evil</wiki> ou <wiki page="Street Fighter (série de jeux vidéo)">Street Fighter</wiki>. On se demande même pourquoi le jeu n'a pas été exposé à plus d'attention: le récent <wiki page="Pragmata (jeu vidéo)">Pragmata</wiki> a été salué par tous comme un très bon produit "simple et sympa" comparé à l'avalanche de succès mijotés aux petits oignons que le studio doit pondre.
 
 C'est peut-être aussi car il a quelque chose d'étrange dans ses graphismes, dans sa présentation,...
 

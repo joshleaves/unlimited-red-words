@@ -24,7 +24,7 @@ Et donc, quinze ans plus tard, un cross-over entre la branche américaine et la 
 
 L'histoire suit à peu près le "reboot": à Pékin, Jackie Chan a ouvert une école de kung-fu, et son élève star, Li Fong, doit suivre sa mère[^1] qui part travailler à New-York. Malgré quelques difficultés à s'adapter à ce monde nouveau, il va vite se trouver un _romantic interest_, et rencontrer un boxeur à qui il va donner des cours. Oui, vous avez bien lu: c'est l'élève qui va transmettre son art, et non pas à un pratiquant d'arts martiaux asiatiques, mais bien à un boxeur américain.
 
-Cette partie est très plaisante, et m'a beaucoup rappelé le film <wiki page="Creed: L'Héritage de Rocky Balboa">Creed</wiki> qui reprenait/faisait suite à <wiki page="Rocky (série de films)">la franchise Rocky</wiki>: de la même manière, on a une nouvelle génération, qui marche dans les pas de la précédente, tout en se l'appropriant avec ses codes à elle (le hip-hop dans les deux cas).
+Cette partie est très plaisante, et m'a beaucoup rappelé le film <wiki page="Creed : L'Héritage de Rocky Balboa">Creed</wiki> qui reprenait/faisait suite à <wiki page="Rocky (série de films)">la franchise Rocky</wiki>: de la même manière, on a une nouvelle génération, qui marche dans les pas de la précédente, tout en se l'appropriant avec ses codes à elle (le hip-hop dans les deux cas).
 
 Pour moi qui me plains que trop de films ne prennent pas le temps de poser leurs personnages, quel plaisir ici que le film prenne la moitié de son temps à développer ceux-ci. Plus encore, cela donne au film une vraie identité, au lieu d'en faire un vulgaire produit à la gloire des stars.
 

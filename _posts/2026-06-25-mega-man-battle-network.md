@@ -56,7 +56,7 @@ Lorsqu'un combat s'engage, _MegaMan.EXE_ et le(s) ennemis se retrouvent sur une 
 
 C'est à la fois très simple, et étonnamment profond une fois maîtrisé. De plus, toujours dans une vibe _Pokémon_, les _chips_ sont au nombre de 176, et les attraper tous(TM) relèvera de la corvée, mais permettra à un joueur créatif d'enchaîner des combos très intéressants, tant les effets sont variés: attaquer avec des pistolets, des épées, des grenades, se défendre avec des boucliers, poser des mines sur le terrain adverse, ou l'inonder d'une vague, ou de flammes qui se baladeront au hasard. Même si j'ai personnellement suivi la logique du "la meilleure défense c'est d'attaquer à balle", l'achievement qui m'a demandé d'obtenir TOUS les _chips_ m'a permis de tous les découvrir et de lire leurs effets très variés.
 
-En 2023, le jeu est ressorti dans <wiki page="Mega Man Battle Network Legacy Collection">une collection de tous les jeux de la série</wiki>. Apparemment, celle-ci n'inclut pas d'option de _fast-forward_. Si vous voulez découvrir cet OVNI étrange mais très intéressant, préférez jouer sur un émulateur qui vous permettra d'accélérer vos déplacements.
+En 2023, le jeu est ressorti dans <wiki lang="en" page="Mega Man Battle Network Legacy Collection">une collection de tous les jeux de la série</wiki>. Apparemment, celle-ci n'inclut pas d'option de _fast-forward_. Si vous voulez découvrir cet OVNI étrange mais très intéressant, préférez jouer sur un émulateur qui vous permettra d'accélérer vos déplacements.
 
 ***
 [^1]: Du nom de [BoycottAdvance](https://gbadev.org/developers.php?author=302), cet émulateur est surtout notable car son auteur, _Julien Frelat_, est français!

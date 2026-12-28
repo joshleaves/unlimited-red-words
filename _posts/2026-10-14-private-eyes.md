@@ -44,7 +44,7 @@ Les personnages secondaires ne sont pas en reste. Je repense à [cette autre sé
 
 Je me plaignais des séries qui en faisaient des caisses et rajoutaient des rebondissements pour un oui ou pour un non, sans construire leurs personnages,... Rien de tout ça ici: les développements prennent leur temps et ont du sens.
 
-La série s'est terminée au bout de cinq saisons. Pas d'annulation ou de coupure douloureuse, pas de _cliffhangers_ qui empêchent de dormir,... juste un non-renouvellement. Mais un _revival_ a commencé cette année: nos héros ont déménagé sur <wiki page="Private Eyes West Coast">la côte ouest</wiki>. Hâte de voir ce que l'avenir réserve désormais à _Angie_ et _Matt_!
+La série s'est terminée au bout de cinq saisons. Pas d'annulation ou de coupure douloureuse, pas de _cliffhangers_ qui empêchent de dormir,... juste un non-renouvellement. Mais un _revival_ a commencé cette année: nos héros ont déménagé sur <wiki lang="en" page="Private Eyes West Coast">la côte ouest</wiki>. Hâte de voir ce que l'avenir réserve désormais à _Angie_ et _Matt_!
 
 ***
 [^1]: Ce qui est un procédé vieux comme le monde: déjà à l'époque de <wiki>Hélène et les Garçons</wiki>, <wiki>Jean-Luc Azoulay</wiki> envoyait en Finlande ("le [pays de la fin](http://sitcomologie.net/2014/03/25/f-comme-finlande/)") les personnages dont les interprètes étaient trop capricieux.

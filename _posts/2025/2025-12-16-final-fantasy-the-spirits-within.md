@@ -27,7 +27,7 @@ Pire encore, cet effort démesuré n'est pas appliqué au reste du cast, pourtan
 
 # Quelle est la finale fantaisie?
 
-Récemment, j'ai suivi les <yt channel="tetryl-VOD">VODs de Tetryl</yt> tandis qu'il traversait les cinq premiers jeux de la célèbre saga. À chaque jeu, la question est revenue: "Qu'est-ce qui fait un Final Fantasy?". C'est une question sur laquelle s'écharpent les fans, entre puristes, _casuals_,... qui ont tous une vision différente de ce qu'est, ou devrait être, le propos commun aux opus de la série.
+Récemment, j'ai suivi les <yt channel="AubergeTetryl">VODs de Tetryl</yt> tandis qu'il traversait les cinq premiers jeux de la célèbre saga. À chaque jeu, la question est revenue: "Qu'est-ce qui fait un Final Fantasy?". C'est une question sur laquelle s'écharpent les fans, entre puristes, _casuals_,... qui ont tous une vision différente de ce qu'est, ou devrait être, le propos commun aux opus de la série.
 
 Entre sa technique, sa direction, et son scénario, le film alterne entre le oui et le non. Clairement, la direction artistique, tout dans le sombre, est indigne d'un **Final Fantasy**. Mais les thèmes, sur la vie, la mort, la renaissance, la planète, l'énergie vitale,... C'est vraiment compliqué à suivre par moments, et l'adaptation américaine du script a totalement foiré le sens final du film, mais c'est toujours proche de ce à quoi la série a habitué les fans, et ceux qui ont aimé <wiki>Final Fantasy VII</wiki> y retrouveront aisément les thèmes qu'ils ont aimé.
 

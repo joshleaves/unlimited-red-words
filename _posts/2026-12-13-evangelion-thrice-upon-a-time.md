@@ -31,7 +31,7 @@ Il est une citation célèbre de <wiki>Brian Eno</wiki> sur le <wiki>The Velvet 
 
 Issue du cerveau d'<wiki>Hideaki Anno</wiki>, la série animée <wiki>Neon Genesis Evangelion</wiki>, diffusée en 1995 sur les petits écrans japonais, a eu un succès bien plus conséquent, mais à peu près le même destin: chacun de ses spectateurs y a trouvé le message qui lui convenait.
 
-Elle a attiré par ses robots (qui sont à mi-chemin entre le <glossary term="Super Robot" markdown="span">_super_</glossary> et le <glossary term="Real Robot" markdown="span">_real_</glossary>), sa mystérieuse esthétique judéo-chrétienne (dont personne n'a caché que "c'était pour faire cool"), la psychologie de ses personnages (apparemment d'inspiration <wiki page="Karl Gustav Jung">Jung-ienne</wiki>), et chacun en a retiré la conversation qu'il voulait avoir:
+Elle a attiré par ses robots (qui sont à mi-chemin entre le <glossary term="Super Robot">_super_</glossary> et le <glossary term="Real Robot">_real_</glossary>), sa mystérieuse esthétique judéo-chrétienne (dont personne n'a caché que "c'était pour faire cool"), la psychologie de ses personnages (apparemment d'inspiration <wiki page="Karl Gustav Jung">Jung-ienne</wiki>), et chacun en a retiré la conversation qu'il voulait avoir:
 
 >C'est une déconstruction du genre du _mecha_   
 > — La moitié des fils de discussion sur [le forum /m/](https://boards.4chan.org/m/catalog)   
@@ -101,7 +101,7 @@ Dans sept ans.
 
 # Je t'aime plus que tu ne le sauras jamais
 
-Et puis en 2018 sortent un <yt video="-xezMJ2s50E" markdown="span">teaser avec _Mari_</yt>, un <yt video="EmABVp4ri5k">autre avec plus de substance</yt>, et même des numéros de scènes, et une date de sortie: Juin 2020. Mieux encore, comme ça avait été le cas pour le troisième film, le combat d'introduction du film est à nouveau diffusé en avant-première, à la <wiki>Japan Expo</wiki>, à _Paris_! On y retrouve _Mari_, qui défonce des _anges_ au-dessus des toits de _Paris_[^11], ce qui est la première fois que l'on voit une ville autre que _Tokyo-3_ dans l'univers d'_Evangelion_. Le combat terminé, à la manière des immeubles de _Tokyo-3_ qui contenaient armes et matériels, tous les immeubles de la capitale se soulèvent pour dévoiler à leur tour leur matériel, en français[^12]!
+Et puis en 2018 sortent un <yt video="-xezMJ2s50E">teaser avec _Mari_</yt>, un <yt video="EmABVp4ri5k">autre avec plus de substance</yt>, et même des numéros de scènes, et une date de sortie: Juin 2020. Mieux encore, comme ça avait été le cas pour le troisième film, le combat d'introduction du film est à nouveau diffusé en avant-première, à la <wiki>Japan Expo</wiki>, à _Paris_! On y retrouve _Mari_, qui défonce des _anges_ au-dessus des toits de _Paris_[^11], ce qui est la première fois que l'on voit une ville autre que _Tokyo-3_ dans l'univers d'_Evangelion_. Le combat terminé, à la manière des immeubles de _Tokyo-3_ qui contenaient armes et matériels, tous les immeubles de la capitale se soulèvent pour dévoiler à leur tour leur matériel, en français[^12]!
 
 C'est une folie, et mes plans entrepreneuriaux à ce moment signifient que je vivrai au Japon lorsque le film sortira. Un plan qui ne se concrétisera pas: le <wiki page="Pandémie de Covid-19">COVID</wiki> passe par là, fout en l'air ma demande de visa, et retarde production et sortie du film. Les fans sont désemparés, et j'ai à peine repris le chemin de la thérapie, lorsqu'arrive le premier vrai trailer, le 25 Décembre 2020: <yt video="10ict3GCxGY">l'ultime cadeau de Noël</yt>.
 
@@ -129,7 +129,7 @@ Ce sont des explosions dans tous les sens, de l'action débridée, et une animat
 
 Là encore, c'est visuellement explosif: _Shinji_ et _Gendō_ se retrouvent à s'affronter dans des <wiki page="Eva (Evangelion)">Evas</wiki> similaires, dans une dimension supérieure, qui transforme leur combat en une revisite des évènements passés de la franchise, certains littéralement réutilisés comme des décors de film. Jusqu'à enfin la prise de conscience: 
 
->But anger won't accomplish anything.
+>But anger won't accomplish anything.   
 > — [NieR](https://lparchive.org/NIER/Update%2060/)
 
 Le combat ne se termine pas à coups de lances, mais par la parole. La conversation dont _Shinji_ avait besoin depuis 1995 est enfin arrivée, et il peut désormais tourner la page. À la manière d'une fin de tournage, il fait le tour des studios, au milieu des caméras, et dit au revoir à tout le monde: la souffrance n'est pas une fatalité, et dans ce nouveau monde, il veut que chacun accède au bonheur auquel il aspire.
@@ -144,7 +144,7 @@ Un jour, une question avait circulé sur Twitter: "Il y a des oeuvres déprimant
 
 Dans les interviews, <wiki page="Hideaki Anno">Anno</wiki> répétait qu'il était à la fois _Shinji_ et _Gendō_, et que les deux étaient basés sur différentes facettes de sa personne. Elles étaient en conflit, et il a aujourd'hui trouvé le moyen d'exprimer comment il les a réconciliées: _Gendō_ ne cherche plus à retrouver une femme perdue, et _Shinji_ <wiki page="Serial Experiments Lain">ferme ce monde, pour en ouvrir un nouveau</wiki>. C'est une proposition radicale, qui joue avec son média, jusqu'à n'utiliser que les storyboards non colorés pour animer certaines scènes.
 
-Mais lorsque la couleur revient, c'est pour célébrer le retour de _Mari_. L'entité chaotique, toujours aussi mystérieuse, suit _Shinji_ dans ce nouveau monde, mettant fin à la <wiki page="Shipping" markdown="span">guerre de _ships_</wiki> qui déchaîne les passions depuis 1995: _Shinji_ ne finit ni avec _Rei_, ni avec _Asuka_, mais avec _Mari_.
+Mais lorsque la couleur revient, c'est pour célébrer le retour de _Mari_. L'entité chaotique, toujours aussi mystérieuse, suit _Shinji_ dans ce nouveau monde, mettant fin à la <wiki page="Shipping">guerre de _ships_</wiki> qui déchaîne les passions depuis 1995: _Shinji_ ne finit ni avec _Rei_, ni avec _Asuka_, mais avec _Mari_.
 
 C'est encore un sujet qui a fait couler beaucoup d'encre, et le personnage semble volontairement avoir été écrit par tout le monde, sauf l'auteur lui-même[^15]. L'amour (accompli!) est un thème nouveau de l'univers d'_Evangelion_, alors beaucoup l'ont rapproché de ce même élément nouveau chez l'auteur: sa femme, <wiki>Moyoko Anno</wiki>. Pas de réponse bien sûr, et l'on trouvera autant d'arguments dans un sens que dans l'autre, mais c'est encore une idée nouvelle qui est balancée pour rappeler que comme l'auteur, l'oeuvre avance et évolue.
 

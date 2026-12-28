@@ -19,9 +19,9 @@ meta:
     total: 32
 ---
 
-J'aime beaucoup la série des <wiki page="Wario (série de jeux vidéo" section="Jeux Wario Land">Wario Land</wiki>. J'avais beaucoup aimé <wiki>Wario Land II</wiki> et son système de niveaux à plusieurs embranchements scénaristiques, et j'ai même fini <wiki>Wario Land 4</wiki> plus d'une fois, appréciant beaucoup ses sprites et ses principes de gameplay.
+J'aime beaucoup la série des <wiki page="Wario (série de jeux vidéo)" section="Jeux Wario Land">Wario Land</wiki>. J'avais beaucoup aimé <wiki>Wario Land II</wiki> et son système de niveaux à plusieurs embranchements scénaristiques, et j'ai même fini <wiki>Wario Land 4</wiki> plus d'une fois, appréciant beaucoup ses sprites et ses principes de gameplay.
 
-Le gros problème, c'est que cet épisode est très court, et qu'en dehors d'une <wiki page="Wario Land: The Shake Dimension">suite sortie en 2008</wiki>, le personnage _Wario_ est désormais dédié à la série <wiki page="Wario (série de jeux vidéo" section="Série WarioWare">WarioWare</wiki>.
+Le gros problème, c'est que cet épisode est très court, et qu'en dehors d'une <wiki page="Wario Land: The Shake Dimension">suite sortie en 2008</wiki>, le personnage _Wario_ est désormais dédié à la série <wiki page="Wario (série de jeux vidéo)" section="Série WarioWare">WarioWare</wiki>.
 
 Heureusement, les _moddeurs_ sont là pour combler nos crises de manque.
 

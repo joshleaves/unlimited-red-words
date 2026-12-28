@@ -71,7 +71,7 @@ L'ami [DarkSoul](https://x.com/DarkSoul4242) a suggéré le terme "déviant", et
 
 ![Oh oui mon doux chevalier](psme/psme-02-0002-saint-seiya.jpg){: .right w="300" h="200" }
 
-La page suivante reprend ce terme (et ouf: chaque édition a le bon goût de rester cohérente avec le terme qu'elle a choisi!), mais surtout, on y découvre un _fan-art_ page pleine totalement LUNAIRE de _Jinpachi_ et _Issei_ <wiki page="Cosplay">cosplayés</wiki> en _Hyoga_ et _Shun_ de <wiki>Saint Seiya</wiki> rejouant la fameuse séquence du <yt video="BUKiff-ei1g#t=7m32s">réchauffement par le cosmos</yt>.
+La page suivante reprend ce terme (et ouf: chaque édition a le bon goût de rester cohérente avec le terme qu'elle a choisi!), mais surtout, on y découvre un _fan-art_ page pleine totalement LUNAIRE de _Jinpachi_ et _Issei_ <wiki page="Cosplay">cosplayés</wiki> en _Hyoga_ et _Shun_ de <wiki>Saint Seiya</wiki> rejouant la fameuse séquence du <yt video="BUKiff-ei1g" time="7m32s">réchauffement par le cosmos</yt>.
 
 L'autrice rappelle quand même qu'elle ne cherche pas à <wiki page="Shipping">shipper</wiki> les deux: c'est juste qu'elle est totalement fan de _Hyoga_.
 
@@ -87,7 +87,7 @@ Je ne sais pas où la mettre, mais vu que je l'ai notée dans mes tweets:
 |-|-|
 |🇫🇷 Panini | Vous allez...<br />...vous moquez de moi, M. Tamura ! |
 
-Alors oui, je sais que les erreurs (et les bugs!) arrivent mais vraiment... <yt video="jEha9_3n99c&t=11s"> vous n'avez pas honte?</yt>
+Alors oui, je sais que les erreurs (et les bugs!) arrivent mais vraiment... <yt video="jEha9_3n99c" time="11s"> vous n'avez pas honte?</yt>
 
 # La richesse de la langue française
 

@@ -21,7 +21,7 @@ meta:
   episodes: 26
 ---
 
-Si je vous parle d'une série s'inspirant de l'oeuvre de <wiki>Jules Vernes</wiki>, sur une jeune fille seule en Europe au début du XXème siècle, qui va partir dans une aventure dans des contrées lointaines, accompagnée d'un garçon et d'un animal de compagnie, pour se retrouver au coeur d'un conflit lié à un mystérieux matériau bleu,... à quoi pensez-vous?
+Si je vous parle d'une série s'inspirant de l'oeuvre de <wiki>Jules Verne</wiki>, sur une jeune fille seule en Europe au début du XXème siècle, qui va partir dans une aventure dans des contrées lointaines, accompagnée d'un garçon et d'un animal de compagnie, pour se retrouver au coeur d'un conflit lié à un mystérieux matériau bleu,... à quoi pensez-vous?
 
 Vous devinez au titre de cet article que je ne vais pas parler de <wiki>Nadia, le secret de l'eau bleue</wiki>...
 

@@ -34,7 +34,7 @@ Pour l'intrigue, on aura l'impression d'être encore une fois dans un épisode d
 
 Cette fois-ci, les ébats entre Samejima et Sho sont calmés, et le mi-temps de l'inspecteur comme parolier est enfin terminé, m'évitant un énième embarras. Malheureusement, le sujet de la musique a été l'occasion, dès le cinquième chapitre, d'être sorti du livre pour de me retrouver face à la réponse qui concluait [ma lecture du précédent tome](/posts/le-requin-de-shinjuku/)...
 
-Tout partait d'un détail très simple: Sho demandait à un patron de bar à passer *Tarkus*, et la narration de mentionner que le patron était sûrement fan du groupe de rock <wiki>SEKAI NO OWARI</wiki> lui aussi. Le roman datant de 1991, et la formation du groupe de 2007, l'incongruité de la chose m'a vite sorti de ma lecture, si bien que j'ai passé l'heure suivante à chercher un ebook Japonais du livre pour trouver la phrase originale, et comprendre ce qu'il en était.
+Tout partait d'un détail très simple: Sho demandait à un patron de bar à passer *Tarkus*, et la narration de mentionner que le patron était sûrement fan du groupe de rock <wiki page="Sekai no Owari">SEKAI NO OWARI</wiki> lui aussi. Le roman datant de 1991, et la formation du groupe de 2007, l'incongruité de la chose m'a vite sorti de ma lecture, si bien que j'ai passé l'heure suivante à chercher un ebook Japonais du livre pour trouver la phrase originale, et comprendre ce qu'il en était.
 
 La réponse à l'énigme était simple: l'auteur n'était pas un voyageur temporel, mais faisait référence à un album nommé <wiki>Tarkus</wiki> datant de 1971. La référence au groupe *SEKAI NO OWARI* n'était donc pas une erreur de traduction ou de référence culturelle mais carrément une pure invention du traducteur.
 

@@ -25,7 +25,7 @@ Bien sûr, j'ai vite réalisé pourquoi mes parents ne voulaient pas m'acheter d
 
 ## Crisis Core: Final Fantasy VII
 
-Je n'ai pas assez de qualificatifs pour décrire <wiki page="Crisis Core: Final Fantasy VII">ce jeu</wiki>, ressorti récemment dans une édition _Reunion_ sur consoles modernes. Préquelle du <wiki page="Final Fantasy VII">classique intemporel</wiki>, le jeu avait tout pour me plaire: une histoire géniale, un gameplay original pensé pour la portable et en partie inspiré de <wiki page="Kingdom Hearts">l'autre série phare de Square-Enix à l'époque</wiki>, <wiki>GACKT</wiki>, une bande-originale mémorable[^3], et une <yt page="2Q7ARs0nMhE">fin poignante</yt> qui vient donner tout son sens à une scène qui n'était qu'un événement optionnel du jeu d'origine.
+Je n'ai pas assez de qualificatifs pour décrire <wiki page="Crisis Core: Final Fantasy VII">ce jeu</wiki>, ressorti récemment dans une édition _Reunion_ sur consoles modernes. Préquelle du <wiki page="Final Fantasy VII">classique intemporel</wiki>, le jeu avait tout pour me plaire: une histoire géniale, un gameplay original pensé pour la portable et en partie inspiré de <wiki page="Kingdom Hearts">l'autre série phare de Square-Enix à l'époque</wiki>, <wiki>GACKT</wiki>, une bande-originale mémorable[^3], et une <yt video="2Q7ARs0nMhE">fin poignante</yt> qui vient donner tout son sens à une scène qui n'était qu'un événement optionnel du jeu d'origine.
 
 >Hey...would you say I became a hero?   
 >— Zack, Crisis Core: Final Fantasy VII (2006)
@@ -60,7 +60,7 @@ Malheureusement, les cours, mêlés à mes velléités de complétion de jeux, m
 
 ## Star Ocean: First Departure
 
-Je ne sais PAS comment j'ai réussi à finir <wiki page="Star Ocean: First Departure">ce jeu</wiki>. Ou plutôt: je sais comment j'ai réussi à ne jamais lancer <wiki page="Star Ocean: The Second Evolution">sa suite</wiki>: elle nécessite des tonnes de <wiki page="Glossaire_du_jeu_de_r%C3%B4le#M">min-maxing</wiki> dès la première minute, ce qui implique de jouer avec un guide à la main...
+Je ne sais PAS comment j'ai réussi à finir <wiki page="Star Ocean: First Departure">ce jeu</wiki>. Ou plutôt: je sais comment j'ai réussi à ne jamais lancer <wiki page="Star Ocean: The Second Evolution">sa suite</wiki>: elle nécessite des tonnes de <wiki page="Glossaire du jeu de rôle" section="M">min-maxing</wiki> dès la première minute, ce qui implique de jouer avec un guide à la main...
 
 Pour ce jeu donc...la série partageant son origine avec celle des [Tales of](/lists/tales-of/), on y retrouve les mêmes problèmes de combat trop brouillon pour moi, malgré un scénario de fantasy (aux éléments faussement estampillés SF) très plaisant.
 
@@ -110,7 +110,7 @@ En 2015, nouveau job, nouvelle copine, et nouvelle routine. Ainsi, chaque matin,
 
 ## Des classiques à la pelle!
 
-Je connais mes limites, et même si j'ai eu plus d'une fois l'occasion de télécharger les jeux de la série [Trails](/lists/trails-of/), le seul qui a attiré mon attention assez longtemps pour que j'ose y jouer fut le spinoff <wiki page="The Legend of Nayuta: Boundless Trails">Nayuta no Kiseki</wiki>, à l'époque exclusif au Japon. Clairement, je n'étais pas vraiment prêt pour des jeux nécessitant autant d'attention que les [Trails](/lists/trails-of/), et cette aventure de type action-RPG, là encore pensée pour la portable, était tout à fait faisable, avec beaucoup de plaisir.
+Je connais mes limites, et même si j'ai eu plus d'une fois l'occasion de télécharger les jeux de la série [Trails](/lists/trails-of/), le seul qui a attiré mon attention assez longtemps pour que j'ose y jouer fut le spinoff <wiki lang="en" page="The Legend of Nayuta: Boundless Trails">Nayuta no Kiseki</wiki>, à l'époque exclusif au Japon. Clairement, je n'étais pas vraiment prêt pour des jeux nécessitant autant d'attention que les [Trails](/lists/trails-of/), et cette aventure de type action-RPG, là encore pensée pour la portable, était tout à fait faisable, avec beaucoup de plaisir.
 
 En revanche, relisant mes notes, je m'interroge sur la présence de <wiki>Valkyrie Profile: Lenneth</wiki>. Je sais que j'ai fini le jeu, mais je m'étonne d'avoir pu le finir à cette époque de ma vie, tant le jeu nécessite des ajustements de tous les instants pour qui veut accéder à la meilleure fin du jeu[^9]... Le jeu est très bien, mais je doute que j'aurais pu avancer dans le jeu sans avoir constamment un guide à côté.
 
@@ -120,13 +120,13 @@ C'est aussi à cette période que, grâce à mon nouveau job qui paye très bien
 
 ## La Corée du jeu
 
-La jaquette de <wiki>Astonishia Story</wiki> m'a longtemps intrigué quand je la voyais. J'ai donc enfin décidé d'y jouer, puis à sa suite, <wiki lang="en" page="Crimson Gem Saga">Crimson Gem Saga</wiki>. Je ne sais vraiment pas quoi en penser. Si les jeux sont très jolis, ils ont vraiment des soucis de finition, certains morceaux de l'histoire sont totalement incompréhensibles, et sont vite répétitifs.
+La jaquette de <wiki>Astonishia Story</wiki> m'a longtemps intrigué quand je la voyais. J'ai donc enfin décidé d'y jouer, puis à sa suite, <wiki lang="en">Crimson Gem Saga</wiki>. Je ne sais vraiment pas quoi en penser. Si les jeux sont très jolis, ils ont vraiment des soucis de finition, certains morceaux de l'histoire sont totalement incompréhensibles, et sont vite répétitifs.
 
 Ce qui me ramène aux questionnements précédents: comment suis-je capable de perdre une semaine sur une purge, mais pas de passer trois jours attentionnés sur un jeu que j'aime?
 
 # 2017: Mise à jour
 
-Il y a bien d'autres jeux que j'ai commencés, pas terminés, tentés,... je pense notamment à <wiki lang="en" page="Z.H.P. Unlosing Ranger VS Darkdeath Evilman">Z.H.P. Unlosing Ranger VS Darkdeath Evilman</wiki>, un jeu totalement fou de <wiki page="Nippon Ichi Software">Nippon Ichi</wiki>, qui m'a vite appris que si j'admire la profondeur de leurs systèmes, je reste imperméable à la discipline requise par leurs jeux...
+Il y a bien d'autres jeux que j'ai commencés, pas terminés, tentés,... je pense notamment à <wiki lang="en">Z.H.P. Unlosing Ranger VS Darkdeath Evilman</wiki>, un jeu totalement fou de <wiki page="Nippon Ichi Software">Nippon Ichi</wiki>, qui m'a vite appris que si j'admire la profondeur de leurs systèmes, je reste imperméable à la discipline requise par leurs jeux...
 
 Mais c'est surtout cette année que je passais le cap d'une nouvelle console. Aidé par l'argent, et beaucoup de séjours au Japon, je profitais de l'un de ceux-ci pour acquérir une <wiki>PlayStation Vita</wiki>, de couleur _Cosmic Red_, bien sûr. Dotée d'un second stick analogique, d'un écran plus grand, et d'une rétro-compatibilité PSP[^10] (et donc PS1), la console venait juste d'être touchée par l'exploit [HENkaku](https://henkaku.xyz/), qui me permettait d'essayer aisément tous les jeux que je voyais dans les magasins de jeux vidéo d'<wiki>Akihabara</wiki>.
 

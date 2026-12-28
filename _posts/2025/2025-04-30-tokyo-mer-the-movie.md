@@ -48,5 +48,5 @@ Mais qui sait, peut-être que comme dans Power Rangers, ils auront un nouveau v�
 * * *
 [^1]: Après ça, les jeux sont faits, rien ne va plus: soit on termine là, soit le filon est encore exploitable et on peut avoir droit à d'autres saisons, ou à une série de films.
 [^2]: Équivalent masculin de la <wiki> Mary-Sue</wiki>, le Gary Stu est un archétype de personnage infaillible et excessivement bon dans tout ce qu'il fait.
-[^3]: La lecture de <wiki>Say Hello to Black Jack</wiki> ou de <wiki>Team Medical Drago</wiki> peut éclairer à ce sujet.
+[^3]: La lecture de <wiki>Say Hello to Black Jack</wiki> ou de <wiki>Team Medical Dragon</wiki> peut éclairer à ce sujet.
 [^4]: Marvin Ringard, alias [<i class="fab fa-x-twitter"></i> @Psoushi](https://x.com/Psoushi), est notamment l'auteur du [Guide du Tokusatsu](https://ynnis-editions.fr/products/le-guide-du-tokusatsu), un ouvrage dédié au genre du Tokusatsu, que je vous recommande chaudement

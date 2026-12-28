@@ -24,7 +24,7 @@ La production actuellement pourrait bien changer de direction et revenir aux jeu
 
 # Tabasser du yokai
 
-Le jeu est un bon vieux <wiki page="Cat%C3%A9gorie:Run_and_gun">Run & Gun</wiki>, où le premier joueur incarnera _Pocky_, une jeune <wiki page="Miko (shintoïsme)">Miko</wiki>, tandis que le second joueur incarnera _Rocky_, un <wiki>tanuki</wiki> facétieux. Il faudra traverser sept niveaux, tous ancrés dans la mythologie japonaise[^1], affronter autant de boss et ennemis issus du <wiki>shintoïsme</wiki>, avant d'arriver à l'écran de crédits pour entrer son nom à côté du _high score_.
+Le jeu est un bon vieux <wiki page="Run and gun">Run & Gun</wiki>, où le premier joueur incarnera _Pocky_, une jeune <wiki page="Miko (shintoïsme)">Miko</wiki>, tandis que le second joueur incarnera _Rocky_, un <wiki>tanuki</wiki> facétieux. Il faudra traverser sept niveaux, tous ancrés dans la mythologie japonaise[^1], affronter autant de boss et ennemis issus du <wiki>shintoïsme</wiki>, avant d'arriver à l'écran de crédits pour entrer son nom à côté du _high score_.
 
 Au-delà de son ambiance, le jeu ne propose malheureusement rien de très neuf: _Pocky_ peut bien gagner des _power-ups_ pour que les projectiles qu'elle tire soient plus dispersés ou plus puissants, mais au-delà de ces évolutions bienvenues, ils sont limités à deux types: des <wiki>o-fuda</wiki>[^2], ou des boules de feu. Et je n'ai même pas l'impression qu'en dehors de la direction que prennent les projectiles, il y ait la moindre différence lorsque l'on passe de l'un à l'autre.
 

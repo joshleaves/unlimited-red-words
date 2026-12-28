@@ -45,6 +45,6 @@ Apparemment, le succès d'Invincible tient surtout à son positionnement sur le 
 [^3]: Comme dans <wiki>Marvel Zombies</wiki>, écrit par _Kirkman_ justement.
 [^4]: Comme dans <wiki>Ultimate X-Men</wiki>, écrit par _Kirkman_ justement.
 [^5]: Comme dans <wiki page="The Walking Dead (comics)">The Walking Dead</wiki>, écrit par _Kirkman_ justement.
-[^6]: Comme dans <wiki lang="en" pabe="Fire Power (comic book)">Fire Power</wiki>, écrit par _Kirkman_ justement.
+[^6]: Comme dans <wiki lang="en" page="Fire Power (comic book)">Fire Power</wiki>, écrit par _Kirkman_ justement.
 [^7]: Une situation qui ne survient qu'une demi-douzaine de fois.
 [^8]: Les gros events de DC Comics, les reboots, etc... ont tous un "crisis" dans le nom.

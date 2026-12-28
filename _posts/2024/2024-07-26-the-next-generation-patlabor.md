@@ -66,7 +66,7 @@ Dans la plus pure tradition Oshii-esque, la série se termine encore sur des int
 * * *
 [^1]: Ce collectif inclut notamment *Mamoru Oshii* (réalisateur du film **Ghost In The Shell**), mais aussi *Akemi Takada* (chara-designeuse, connue pour son travail sur **Max et Compagnie**, **Juliette Je T'aime**, et **Creamy**), *Yutaka Izubuchi* (mecha designer), *Kazunori Itō* (écrivain, connu pour la franchise **.hack**), et *Masami Yuki* (mangaka, un peu moins connu par chez nous).
 [^2]: Un futur proche se déroulant potentiellement en...1998–2002.
-[^3]: Plus précisément: le <wiki page="Grunmman F-14 Tomcat">F-14 Tomcat</wiki>.
+[^3]: Plus précisément: le <wiki page="Grumman F-14 Tomcat">F-14 Tomcat</wiki>.
 [^4]: Dans un épisode assez célèbre, l'unité entière se retrouve dans une "guerre" avec le seul restaurant de proximité car celui-ci refuse désormais de les livrer.
 [^5]: A l'exception des trois films réalisés par *Mamoru Oshii*, dont les propos plus sérieux traitent de trans-humanisme et de politique.
 [^6]: Si _Kanuka Clancy_, l'originale, venait du NYPD, _Ekaterina Krachevna Kankaeva_ (ou "Kasha") vient du FSB, fume clope sur clope, et conduit une moto <wiki>Ducati 1199 Panigale</wiki>.

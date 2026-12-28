@@ -49,7 +49,7 @@ Je me souviens des scènes de planque, de scènes de filatures, de moments malai
 
 # La dernière prise d'otages de l'année
 
-Et donc, tous ces petits éléments arrivent en collision: l'affaire "urgente" sur laquelle _Aoshima_ s'est précipité était la dégradation d'une oeuvre d'art par <wiki lang="en" page="Goro Inagaki">Goro Inagaki</wiki> du groupe <wiki page="SMAP (groupe)">SMAP</wiki>, il est repéré "par hasard" par _Aoshima_ qui l'enferme, avant qu'il ne s'évade et décide de prendre le commissariat entier en otage.
+Et donc, tous ces petits éléments arrivent en collision: l'affaire "urgente" sur laquelle _Aoshima_ s'est précipité était la dégradation d'une oeuvre d'art par <wiki lang="en">Goro Inagaki</wiki> du groupe <wiki page="SMAP (groupe)">SMAP</wiki>, il est repéré "par hasard" par _Aoshima_ qui l'enferme, avant qu'il ne s'évade et décide de prendre le commissariat entier en otage.
 
 À ce moment-là, on est vraiment dans le <wiki>Vaudeville</wiki>: la femme d'_Uozumi_, _Angela_, est là pour lui mettre des claques car ses suspicions sont infondées, le mec de _Sumire_ est là en _moon boots_ et skis à la main, car il veut vraiment l'inviter à skier, les "trois amigos" qui règnent sur le commissariat ont trouvé quoi faire pour la fête de fin d'année,...
 
