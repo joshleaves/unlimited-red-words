@@ -31,7 +31,7 @@ Il est une citation célèbre de <wiki>Brian Eno</wiki> sur le <wiki>The Velvet 
 
 Issue du cerveau d'<wiki>Hideaki Anno</wiki>, la série animée <wiki>Neon Genesis Evangelion</wiki>, diffusée en 1995 sur les petits écrans japonais, a eu un succès bien plus conséquent, mais à peu près le même destin: chacun de ses spectateurs y a trouvé le message qui lui convenait.
 
-Elle a attiré par ses robots (qui sont à mi-chemin entre le _super_ et le [_real_](/posts/the-next-generation-patlabor/)), sa mystérieuse esthétique judéo-chrétienne (dont personne n'a caché que "c'était pour faire cool"), la psychologie de ses personnages (apparemment d'inspiration <wiki page="Karl Gustav Jung">Jung-ienne</wiki>), et chacun en a retiré la conversation qu'il voulait avoir:
+Elle a attiré par ses robots (qui sont à mi-chemin entre le <glossary term="Super Robot" markdown="span">_super_</glossary> et le <glossary term="Real Robot" markdown="span">_real_</glossary>), sa mystérieuse esthétique judéo-chrétienne (dont personne n'a caché que "c'était pour faire cool"), la psychologie de ses personnages (apparemment d'inspiration <wiki page="Karl Gustav Jung">Jung-ienne</wiki>), et chacun en a retiré la conversation qu'il voulait avoir:
 
 >C'est une déconstruction du genre du _mecha_   
 > — La moitié des fils de discussion sur [le forum /m/](https://boards.4chan.org/m/catalog)   

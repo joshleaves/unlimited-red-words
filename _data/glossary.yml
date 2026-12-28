@@ -1,0 +1,26 @@
+# Glossaire du blog — un terme par entrée.
+# Champs : term (obligatoire), definition (un paragraphe, avec Markdown et
+# balises maison <wiki> / <yt>), aliases (optionnel, liste de clés de recherche).
+# La recherche est exacte (casse et accents compris) ; ajoute des clés dans
+# aliases si besoin. Dans un article :
+# <glossary term="Real Robot">real</glossary> ou, sans attribut, <glossary>Real Robot</glossary>.
+
+- term: "Real Robot"
+  definition: >-
+    Catégorie des œuvres de robots japonaises où le robot se veut réaliste: un
+    Gundam a besoin d'une piste d'envol et de carburant, ce sont des productions
+    militaires, avec des prototypes et des modèles de production de masse, et il
+    peut arriver qu'ils manquent de munitions.
+
+- term: "Super Robot"
+  definition: >-
+    Catégorie des œuvres de robots japonaises où le réalisme n'a que peu
+    d'importance: les attaques sont impossibles et exagérées (les
+    fulguro-poings de Goldorak), et seule la règle de la coolitude prévaut.
+
+- term: "Tokusatsu"
+  definition: >-
+    Genre japonais du spectacle en prise de vues réelles qui repose sur les
+    effets spéciaux: monstres en costume, maquettes, pyrotechnie et cascades.
+    Les franchises les plus connues sont Godzilla, Ultraman, Kamen Rider et
+    Super Sentai.
