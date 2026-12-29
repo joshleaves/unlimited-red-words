@@ -1,22 +1,14 @@
 name: "Bayside Shakedown"
 icon: 📺
 entries:
-# Moviess
-  - title: "🎬 Bayside Shakedown: The Movie 2 - Blockade the Rainbow Bridge!"
-    release_date: 2003-07-19
-    finished_date: true
-
 # Spin-offs
-  - title: "🎬 Bayside Shakedown: Negotiator Masayoshi Mashita"
-    release_date: 2005-05-07
-    finished_date: true
-  - title: "🎬 Bayside Shakedown: The Suspect Shinji Muroi"
+  - title: "🎬 Bayside Shakedown Legend: The Suspect Shinji Muroi"
     release_date: 2005-08-27
     finished_date: true
-  - title: "📺 Bayside Shakedown: Fugitive Joichiro Kijima"
+  - title: "📺 Bayside Shakedown Legend: Fugitive Joichiro Kijima"
     release_date: 2005-12-10
     finished_date: true
-  - title: "📺 Bayside Shakedown: Lawyer Hideki Haijima"
+  - title: "📺 Bayside Shakedown Legend: Lawyer Hideki Haijima"
     release_date: 2006-10-28
     finished_date: true
 
@@ -31,8 +23,10 @@ entries:
 # Shinji Muroi
   - title: "🎬 Bayside Shakedown: Shinji Muroi: The Undefeated"
     release_date: 2024-10-11
+    dropped: true
   - title: "🎬 Bayside Shakedown: Shinji Muroi: The One Who Lives On"
     release_date: 2024-11-15
+    dropped: true
 
 groups:
   - title: "Original Series"
@@ -43,12 +37,12 @@ groups:
       - "📺 Bayside Shakedown: Fall Crime Eradication Special"
       - "🎬 Bayside Shakedown: The Movie"
       - "🎬 Bayside Shakedown: The Movie 2 - Blockade the Rainbow Bridge!"
-  - title: "Spin-offs"
+  - title: "Bayside Shakedown Legend"
     entries:
-      - "🎬 Bayside Shakedown: Negotiator Masayoshi Mashita"
-      - "🎬 Bayside Shakedown: The Suspect Shinji Muroi"
-      - "📺 Bayside Shakedown: Fugitive Joichiro Kijima"
-      - "📺 Bayside Shakedown: Lawyer Hideki Haijima"
+      - "🎬 Bayside Shakedown Legend: Negotiator Masayoshi Mashita"
+      - "🎬 Bayside Shakedown Legend: The Suspect Shinji Muroi"
+      - "📺 Bayside Shakedown Legend: Fugitive Joichiro Kijima"
+      - "📺 Bayside Shakedown Legend: Lawyer Hideki Haijima"
   - title: "Revival"
     entries:
       - "🎬 Bayside Shakedown: The Movie 3 - Set the Guys Loose!"
