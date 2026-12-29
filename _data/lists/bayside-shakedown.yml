@@ -2,9 +2,6 @@ name: "Bayside Shakedown"
 icon: 📺
 entries:
 # Spin-offs
-  - title: "📺 Bayside Shakedown Legend: Fugitive Joichiro Kijima"
-    release_date: 2005-12-10
-    finished_date: true
   - title: "📺 Bayside Shakedown Legend: Lawyer Hideki Haijima"
     release_date: 2006-10-28
     finished_date: true
