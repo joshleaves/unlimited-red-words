@@ -1,11 +1,6 @@
 name: "Bayside Shakedown"
 icon: 📺
 entries:
-# Spin-offs
-  - title: "📺 Bayside Shakedown Legend: Lawyer Hideki Haijima"
-    release_date: 2006-10-28
-    finished_date: true
-
 # Revival
   - title: "🎬 Bayside Shakedown: The Movie 3 - Set the Guys Loose!"
     release_date: 2010-07-03
