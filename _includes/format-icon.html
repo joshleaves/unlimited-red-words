@@ -1,0 +1,13 @@
+{%- comment -%}
+  Format emoji for TV series posts (derived from meta.format).
+  Usage: {% include format-icon.html format=post.meta.format %}
+{%- endcomment -%}
+{%- assign fmt = include.format | downcase | strip -%}
+{%- case fmt -%}
+  {%- when 'anime' -%}🇯🇵
+  {%- when 'j-drama' -%}🇯🇵
+  {%- when 'tokusatsu' -%}🇯🇵
+  {%- when 'k-drama' -%}🇰🇷
+  {%- when 'animation' -%}🗺️
+  {%- when 'live' -%}🗺️
+{%- endcase -%}

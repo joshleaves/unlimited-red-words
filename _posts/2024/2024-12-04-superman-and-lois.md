@@ -11,6 +11,7 @@ country: US
 rating: 3
 release_date: 2021-02-23
 meta:
+  format: "Live"
   imdb: "https://www.imdb.com/title/tt11192306/"
   wikipedia: "https://en.wikipedia.org/wiki/Superman_%26_Lois"
   start_date: 2021-02-23

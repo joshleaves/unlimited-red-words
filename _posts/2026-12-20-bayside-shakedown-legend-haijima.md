@@ -12,6 +12,7 @@ rating: 2
 release_date: 2006-10-28
 meta:
   list: "Bayside Shakedown"
+  format: "J-Drama"
   imdb: "https://www.imdb.com/title/tt33079517/"
   mydramalist: "https://mydramalist.com/32062-the-lawyer-hajima-hideki"
   start_date: 2006-10-28

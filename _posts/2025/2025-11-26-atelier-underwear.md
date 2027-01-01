@@ -11,6 +11,7 @@ country: JP
 rating: 4
 release_date: 2015-09-02
 meta:
+  format: "J-Drama"
   imdb: "https://www.imdb.com/title/tt4790548/"
   mydramalist: https://mydramalist.com/15455-underwear
   wikipedia: "https://fr.wikipedia.org/wiki/Atelier_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)"

@@ -11,6 +11,7 @@ country: KR
 rating: 3
 release_date: 2025-11-30
 meta:
+  format: "K-Drama"
   imdb: "https://www.imdb.com/title/tt37506062/"
   mydramalist: "https://mydramalist.com/763061-mean-love"
   wikipedia: "https://fr.wikipedia.org/wiki/Au_plaisir_de_ne_pas_faire_ta_connaissance"

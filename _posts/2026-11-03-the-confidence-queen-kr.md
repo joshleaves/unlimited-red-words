@@ -12,6 +12,7 @@ rating: 2
 release_date: 2025-09-06
 meta:
   list: "The Confidence Man JP"
+  format: "K-Drama"
   imdb: "https://www.imdb.com/title/tt37262316/"
   watch: "https://www.primevideo.com/detail/0NUN3HP4XK8X5ARMVEW09H3HE3"
   wikipedia: "https://en.wikipedia.org/wiki/Confidence_Queen_(TV_series)"

@@ -11,6 +11,7 @@ country: UK
 rating: 2
 release_date: 2022-06-30
 meta:
+  format: "Live"
   imdb: "https://www.imdb.com/title/tt7939800/"
   wikipedia: "https://fr.wikipedia.org/wiki/The_Undeclared_War"
   start_date: 2022-06-30

@@ -12,6 +12,7 @@ rating: 3
 release_date: 2005-12-10
 meta:
   list: "Bayside Shakedown"
+  format: "J-Drama"
   imdb: "https://www.imdb.com/title/tt1314869/"
   mydramalist: "https://mydramalist.com/32186-the-fugitive-kijima-jouichirou"
   start_date: 2005-12-10

@@ -11,6 +11,7 @@ country: US
 rating: 2
 release_date: 2016-07-15
 meta:
+  format: "Live"
   imdb: "https://www.imdb.com/title/tt4574334/"
   wikipedia: "https://fr.wikipedia.org/wiki/Stranger_Things"
   netflix: "https://www.netflix.com/title/80057281"

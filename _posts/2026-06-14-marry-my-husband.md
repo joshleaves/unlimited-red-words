@@ -11,6 +11,7 @@ country: KR
 rating: 4
 release_date: 2024-01-01
 meta:
+  format: "K-Drama"
   imdb: "https://www.imdb.com/title/tt26628595/"
   watch: "https://www.primevideo.com/detail/0U9LVA2T8NCPW1W1B51AGU7KCR"
   mydramalist: "https://mydramalist.com/747733-marry-my-husband"

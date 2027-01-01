@@ -12,6 +12,7 @@ rating: 4
 release_date: 2022-01-13
 meta:
   list: "DC Universe"
+  format: "Live"
   imdb: "https://www.imdb.com/title/tt13146488/"
   wikipedia: "https://fr.wikipedia.org/wiki/Peacemaker_(série_télévisée)"
   start_date: 2022-01-13

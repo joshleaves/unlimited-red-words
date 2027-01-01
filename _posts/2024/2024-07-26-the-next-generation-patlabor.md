@@ -11,6 +11,7 @@ country: JP
 rating: 4
 release_date: 2014-03-08
 meta:
+  format: "J-Drama"
   imdb: "https://www.imdb.com/title/tt2789534/"
   mydramalist: "https://mydramalist.com/20092-the-next-generation-patlabor"
   wikipedia: "https://en.wikipedia.org/wiki/The_Next_Generation:_Patlabor"

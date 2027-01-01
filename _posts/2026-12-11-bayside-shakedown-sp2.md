@@ -12,6 +12,7 @@ rating: 3
 release_date: 1998-06-19
 meta:
   list: "Bayside Shakedown"
+  format: "J-Drama"
   imdb: "https://www.imdb.com/title/tt0271096/"
   mydramalist: "https://mydramalist.com/13055-odoru-daisosasen-bangaihen-wangansho-fukei-monogatari-shoka-no-koutsuanzen-special"
   start_date: 1998-06-19

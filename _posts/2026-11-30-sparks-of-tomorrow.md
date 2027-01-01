@@ -11,6 +11,7 @@ country: JP
 rating: 3
 release_date: 2026-07-05
 meta:
+  format: "Anime"
   imdb: "https://www.imdb.com/title/tt38939446/"
   netflix: "https://www.netflix.com/title/81698957"
   wikipedia: "https://en.wikipedia.org/wiki/Sparks_of_Tomorrow"

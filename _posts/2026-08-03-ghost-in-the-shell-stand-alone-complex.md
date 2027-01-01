@@ -11,6 +11,7 @@ country: JP
 rating: 4
 release_date: 2002-10-01
 meta:
+  format: "Anime"
   imdb: "https://www.imdb.com/title/tt0346314/"
   anidb: "https://anidb.net/anime/247"
   wikipedia: "https://fr.wikipedia.org/wiki/Ghost_in_the_Shell:_Stand_Alone_Complex"

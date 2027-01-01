@@ -11,6 +11,7 @@ country: JP
 rating: 3
 release_date: 2023-07-11
 meta:
+  format: "Anime"
   imdb: "https://www.imdb.com/title/tt24240038/"
   wikipedia: "https://fr.wikipedia.org/wiki/Synduality"
   start_date: 2023-07-11

@@ -11,6 +11,7 @@ country: FR
 rating: 4
 release_date: 2023-02-23
 meta:
+  format: "Live"
   imdb: "https://www.imdb.com/title/tt26605367/"
   watch: "https://www.primevideo.com/detail/amzn1.dv.gti.11a0ca51-ef4c-4d44-bb01-535eecbe2520"
   wikipedia: "https://fr.wikipedia.org/wiki/C%C5%93urs_noirs"

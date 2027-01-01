@@ -11,6 +11,7 @@ country: US
 rating: 4
 release_date: 2004-09-22
 meta:
+  format: "Live"
   imdb: "https://www.imdb.com/title/tt0412253/"
   wikipedia: "https://en.wikipedia.org/wiki/Veronica_Mars"
   start_date: 2004-09-22

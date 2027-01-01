@@ -11,6 +11,7 @@ country: US
 rating: 2
 release_date: 2019-05-31
 meta:
+  format: "Live"
   imdb: "https://www.imdb.com/title/tt1869454/"
   wikipedia: "https://fr.wikipedia.org/wiki/Good_Omens_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)"
   start_date: 2019-05-31

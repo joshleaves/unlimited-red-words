@@ -11,6 +11,7 @@ country: JP
 rating: 4
 release_date: 1999-02-07
 meta:
+  format: "Anime"
   imdb: "https://www.imdb.com/title/tt0303503/"
   anidb: "https://anidb.net/anime/888"
   wikipedia: "https://fr.wikipedia.org/wiki/Magical_DoReMi"

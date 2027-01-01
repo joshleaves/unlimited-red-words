@@ -11,6 +11,7 @@ country: FR
 rating: 3
 release_date: 2002-05-04
 meta:
+  format: "Animation"
   imdb: "https://www.imdb.com/title/tt0367324/"
   wikipedia: "https://fr.wikipedia.org/wiki/Funky_Cops"
   watch: "https://www.primevideo.com/detail/0TKQG2J6D0L2GODOMXJUCTYXI9"

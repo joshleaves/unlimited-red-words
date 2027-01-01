@@ -11,6 +11,7 @@ country: FR
 rating: 2
 release_date: 2006-01-12
 meta:
+  format: "Live"
   imdb: "https://www.imdb.com/title/tt0497156/"
   wikipedia: "https://fr.wikipedia.org/wiki/RIS_police_scientifique"
   start_date: 2006-01-12

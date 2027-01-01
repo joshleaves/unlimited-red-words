@@ -12,6 +12,7 @@ rating: 3
 release_date: 1998-10-06
 meta:
   list: "Bayside Shakedown"
+  format: "J-Drama"
   imdb: "https://www.imdb.com/title/tt0271094/"
   mydramalist: "https://mydramalist.com/13071-odoru-daisousasen-aki-no-hanzai-bokumetsu-special"
   start_date: 1998-10-06

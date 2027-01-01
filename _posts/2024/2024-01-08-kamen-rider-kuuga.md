@@ -12,6 +12,7 @@ rating: 4
 release_date: 2000-01-30
 meta:
   list: "Kamen Rider"
+  format: "Tokusatsu"
   imdb: "https://www.imdb.com/title/tt0188340/"
   mydramalist: "https://mydramalist.com/3409-kamen-rider-kuuga"
   wikipedia: "https://kamenrider.fandom.com/wiki/Kamen_Rider_Kuuga"

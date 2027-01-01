@@ -12,6 +12,7 @@ rating: 4
 release_date: 2001-06-20
 meta:
   list: "South Park"
+  format: "Animation"
   imdb: "https://www.imdb.com/title/tt0121955/"
   wikipedia: "https://fr.wikipedia.org/wiki/South_Park"
   start_date: 2001-06-20

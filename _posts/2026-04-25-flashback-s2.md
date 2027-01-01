@@ -11,6 +11,7 @@ country: FR
 rating: 4
 release_date: 2025-02-19
 meta:
+  format: "Live"
   imdb: "https://www.imdb.com/title/tt32574953/"
   wikipedia: "https://fr.wikipedia.org/wiki/Flashback_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e)"
   start_date: 2025-02-19

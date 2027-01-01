@@ -12,6 +12,7 @@ rating: 3
 release_date: 1997-12-30
 meta:
   list: "Bayside Shakedown"
+  format: "J-Drama"
   imdb: "https://www.imdb.com/title/tt0271095/"
   mydramalist: "https://mydramalist.com/5931-odoru-daisosasen-nenmatsu-tokubetsu-keikai-special"
   start_date: 1997-12-30

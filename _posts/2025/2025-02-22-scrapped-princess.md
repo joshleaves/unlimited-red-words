@@ -11,6 +11,7 @@ country: JP
 rating: 2
 release_date: 2003-04-08
 meta:
+  format: "Anime"
   imdb: "https://www.imdb.com/title/tt0409612/"
   anidb: "https://anidb.net/anime/640"
   wikipedia: "https://en.wikipedia.org/wiki/Scrapped_Princess"

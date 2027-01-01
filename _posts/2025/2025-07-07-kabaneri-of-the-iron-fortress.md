@@ -11,6 +11,7 @@ country: JP
 rating: 4
 release_date: 2016-04-08
 meta:
+  format: "Anime"
   imdb: "https://www.imdb.com/title/tt5556656/"
   anidb: "https://anidb.net/anime/10951"
   wikipedia: "https://fr.wikipedia.org/wiki/Kabaneri_of_the_Iron_Fortress"

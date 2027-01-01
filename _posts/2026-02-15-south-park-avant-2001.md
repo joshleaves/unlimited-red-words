@@ -12,6 +12,7 @@ rating: 4
 release_date: 1997-08-13
 meta:
   list: "South Park"
+  format: "Animation"
   imdb: "https://www.imdb.com/title/tt0121955/"
   wikipedia: "https://fr.wikipedia.org/wiki/South_Park"
   start_date: 1997-08-13

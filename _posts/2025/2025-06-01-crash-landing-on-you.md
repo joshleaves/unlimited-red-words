@@ -11,6 +11,7 @@ country: KR
 rating: 4
 release_date: 2019-12-14
 meta:
+  format: "K-Drama"
   imdb: "https://www.imdb.com/title/tt10850932/"
   mydramalist: "https://mydramalist.com/35729-emergency-lands-of-love"
   wikipedia: "https://fr.wikipedia.org/wiki/Crash_Landing_on_You"

@@ -11,6 +11,7 @@ country: CA
 rating: 3
 release_date: 2016-05-26
 meta:
+  format: "Live"
   imdb: "https://www.imdb.com/title/tt5722298/"
   wikipedia: "https://en.wikipedia.org/wiki/Private_Eyes_(TV_series)"
   start_date: 2016-05-26

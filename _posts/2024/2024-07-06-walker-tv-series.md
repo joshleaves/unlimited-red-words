@@ -11,6 +11,7 @@ country: US
 rating: 3
 release_date: 2021-01-21
 meta:
+  format: "Live"
   imdb: "https://www.imdb.com/title/tt11006642/"
   wikipedia: "https://en.wikipedia.org/wiki/Walker_(TV_series)"
   start_date: 2021-01-21

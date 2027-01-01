@@ -11,6 +11,7 @@ country: JP
 rating: 1
 release_date: 1970-01-01
 meta:
+  format: "Anime"
   imdb: "https://www.imdb.com/title/tt0965568/"
   wikipedia: "https://en.wikipedia.org/wiki/Coyote_Ragtime_Show"
   start_date: 2006-07-03

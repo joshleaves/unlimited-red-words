@@ -11,6 +11,7 @@ country: US
 rating: 4
 release_date: 2026-05-25
 meta:
+  format: "Live"
   watch: "https://www.primevideo.com/detail/0TPA7F48GEJVGD8KKM1NC6QQ9Q/"
   imdb: "https://www.imdb.com/title/tt30460310/"
   wikipedia: "https://fr.wikipedia.org/wiki/Spider-Noir"

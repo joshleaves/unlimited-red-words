@@ -12,6 +12,7 @@ rating: 4
 release_date: 2023-11-17
 meta:
   list: "Monsterverse"
+  format: "Live"
   imdb: "https://www.imdb.com/title/tt17220216/"
   wikipedia: "https://en.wikipedia.org/wiki/Monarch:_Legacy_of_Monsters"
   start_date: 2023-11-17

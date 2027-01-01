@@ -11,6 +11,7 @@ country: JP
 rating: 1
 release_date: 2006-04-04
 meta:
+  format: "Anime"
   imdb: "https://www.imdb.com/title/tt0953916/"
   watch: "https://www.crunchyroll.com/fr/series/G9VHN91JV/air-gear"
   anidb: "https://anidb.net/anime/4196"

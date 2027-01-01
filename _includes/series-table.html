@@ -1,0 +1,60 @@
+{% comment %}
+  Sortable table of TV series posts (title with format emoji, airing years,
+  episodes count, watched date, rating).
+  Usage: {% include series-table.html posts=page.posts filter=true %}
+{% endcomment %}
+{% assign posts = include.posts %}
+
+{% if include.filter %}
+  {% assign format_names = '' | split: ',' %}
+  {% for post in posts %}
+    {% assign fname = post.meta.format %}
+    {% if fname %}
+      {% assign format_names = format_names | push: fname %}
+    {% endif %}
+  {% endfor %}
+  {% assign format_names = format_names | uniq | sort %}
+  <div class="platform-filter mb-3">
+    {% for fname in format_names %}
+      <a class="platform-filter-badge" href="/categories/série-tv/{{ fname | slugify }}/">{% include format-icon.html format=fname %}<span>{{ fname }}</span></a>
+    {% endfor %}
+  </div>
+{% endif %}
+
+<div class="table-responsive">
+  <table class="table table-striped table-hover sortable">
+    <thead>
+      <tr>
+        <th data-sort="text">Nom</th>
+        <th data-sort="date" class="text-nowrap">Diffusion</th>
+        <th data-sort="number" class="text-nowrap">Éps.</th>
+        <th data-sort="date" class="text-nowrap">Vu</th>
+        <th data-sort="number" class="text-nowrap">★</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for post in posts %}
+      {% assign start = post.meta.start_date | default: post.release_date %}
+      {% assign end = post.meta.end_date | default: start %}
+      {% assign startYear = start | date: '%Y' %}
+      {% assign endYear = end | date: '%Y' %}
+      {% assign seasons = post.meta.seasons %}
+      {% assign episodes = post.meta.episodes %}
+      {% if seasons == 1 and episodes == 1 %}
+        {% assign epsTitle = 'Téléfilm' %}
+      {% elsif seasons == 1 %}
+        {% assign epsTitle = episodes | append: ' épisodes' %}
+      {% else %}
+        {% assign epsTitle = episodes | append: ' épisodes (' | append: seasons | append: ' saisons)' %}
+      {% endif %}
+      <tr>
+        <td data-sort-value="{{ post.title | escape }}"><a href="{{ post.url | relative_url }}">{% include format-icon.html format=post.meta.format %} <span class="post-title">{{ post.title }}</span></a></td>
+        <td data-sort-value="{{ start | date: '%Y-%m-%d' }}" class="text-nowrap">{{ startYear }}{% if endYear != startYear %}–{{ endYear }}{% endif %}</td>
+        <td data-sort-value="{{ episodes }}" class="text-nowrap" title="{{ epsTitle }}">{{ episodes }}</td>
+        <td data-sort-value="{{ post.date | date: '%Y-%m-%d' }}" class="text-nowrap">{{ post.date | date: '%d/%m/%Y' }}</td>
+        <td data-sort-value="{{ post.rating }}">{{ post.rating }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>

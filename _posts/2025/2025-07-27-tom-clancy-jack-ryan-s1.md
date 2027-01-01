@@ -12,6 +12,7 @@ rating: 3
 release_date: 2018-08-31
 meta:
   list: "Tom Clancy"
+  format: "Live"
   imdb: "https://www.imdb.com/title/tt5057054/"
   wikipedia: "https://en.wikipedia.org/wiki/Jack_Ryan_(TV_series)"
   start_date: 2018-08-31

@@ -12,6 +12,7 @@ rating: 3
 release_date: 2025-04-08
 meta:
   list: "Mobile Suit Gundam"
+  format: "Anime"
   imdb: "https://www.imdb.com/title/tt34880941/"
   wikipedia: "https://fr.wikipedia.org/wiki/Mobile_Suit_Gundam_GQuuuuuuX"
   start_date: 2025-04-08

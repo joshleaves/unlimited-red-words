@@ -12,6 +12,7 @@ rating: 3
 release_date: 1997-01-07
 meta:
   list: "Bayside Shakedown"
+  format: "J-Drama"
   watch: "https://www.netflix.com/title/81946821"
   imdb: "https://www.imdb.com/title/tt0210199/"
   wikipedia: "https://en.wikipedia.org/wiki/Bayside_Shakedown"

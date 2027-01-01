@@ -11,6 +11,7 @@ country: JP
 rating: 1
 release_date: 2002-01-05
 meta:
+  format: "Anime"
   imdb: "https://www.imdb.com/title/tt1576820/"
   anidb: "https://anidb.net/anime/477"
   wikipedia: "https://fr.wikipedia.org/wiki/Le_Secret_du_sable_bleu"

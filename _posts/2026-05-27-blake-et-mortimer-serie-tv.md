@@ -11,6 +11,7 @@ country: FR
 rating: 3
 release_date: 1997-04-19
 meta:
+  format: "Animation"
   watch: "https://www.primevideo.com/-/fr/detail/0STCJ7RRBQRHYLY1LN6WV93IZA"
   imdb: "https://www.imdb.com/title/tt0305003/"
   wikipedia: "https://fr.wikipedia.org/wiki/Blake_et_Mortimer_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d%27animation)"

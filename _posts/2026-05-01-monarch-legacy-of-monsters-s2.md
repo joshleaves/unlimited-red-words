@@ -12,6 +12,7 @@ rating: 4
 release_date: 2026-02-27
 meta:
   list: "Monsterverse"
+  format: "Live"
   imdb: "https://www.imdb.com/title/tt17220216/"
   wikipedia: "https://en.wikipedia.org/wiki/Monarch:_Legacy_of_Monsters"
   start_date: 2026-02-27
