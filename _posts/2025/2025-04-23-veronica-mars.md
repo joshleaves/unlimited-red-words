@@ -7,7 +7,7 @@ tags: []
 media_subpath: /assets/images
 image:
   path: 2025/2025-04-23-veronica-mars.jpg
-country: JP
+country: US
 rating: 4
 release_date: 2004-09-22
 meta:

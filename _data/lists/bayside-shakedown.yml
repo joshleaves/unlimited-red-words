@@ -13,6 +13,10 @@ entries:
   - title: "🎬 Bayside Shakedown: Shinji Muroi: The One Who Lives On"
     release_date: 2024-11-15
     dropped: true
+# N.E.W.
+  - title: "🎬 Bayside Shakedown N.E.W."
+    release_date: 2026-09-18
+    dropped: true
 
 groups:
   - title: "Original Series"
@@ -38,3 +42,6 @@ groups:
     entries:
       - "🎬 Bayside Shakedown: Shinji Muroi: The Undefeated"
       - "🎬 Bayside Shakedown: Shinji Muroi: The One Who Lives On"
+  - title: "N.E.W."
+    entries:
+      - "🎬 Bayside Shakedown N.E.W."

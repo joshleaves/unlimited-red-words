@@ -7,7 +7,7 @@ tags: []
 media_subpath: /assets/images
 image:
   path: 2024/2024-04-21-tokyo-vice-tv.webp
-country: JP
+country: US
 rating: 3
 release_date: 2022-04-07
 meta:
